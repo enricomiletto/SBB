@@ -4,16 +4,8 @@
 //
 //  Scans for the SBB on-board Eddystone-UID beacons, decodes the carriage's
 //  12-digit EVN out of the advertisement, and matches it against a bundled
-//  database of 48 trains (Zürich Oerlikon weekday workings) to tell you which
-//  carriage of which train you are in. The nearest beacon (strongest RSSI) is
-//  treated as "your" carriage.
-//
-//  How the beacon is decoded (reverse-engineered from the SBB Inclusive app):
-//    - Frame is Eddystone-UID: service data for 16-bit UUID 0xFEAA.
-//    - Byte 0 = frame type (0x00 = UID), byte 1 = tx power.
-//    - Bytes 2..17 (namespace 10 + instance 6) are ASCII text:
-//      the first 12 digits are the carriage EVN (e.g. "948515020063"),
-//      the trailing characters (e.g. "D53") are an in-car position code.
+//  database of trains to tell you which carriage of which train you are in.
+//  The nearest beacon (strongest RSSI) is treated as "your" carriage.
 //
 
 import SwiftUI
@@ -32,34 +24,47 @@ struct Carriage: Codable, Identifiable {
     var id: String { "\(train)-\(position)-\(evnDigits)" }
 }
 
-struct TrainDB: Codable {
-    struct Meta: Codable { let source: String; let trains: Int; let carriages: Int }
-    let meta: Meta
-    let carriages: [Carriage]
+/// Decodes a single carriage but never throws: a malformed row becomes nil
+/// instead of failing the whole file.
+private struct LossyCarriage: Codable {
+    let value: Carriage?
+    init(from decoder: Decoder) throws { value = try? Carriage(from: decoder) }
+}
+
+/// What the on-disk trains.json is read as. Only `carriages` is required;
+/// `meta` is ignored on purpose so the file's meta shape can vary freely.
+private struct RawDB: Codable {
+    let carriages: [LossyCarriage]
 }
 
 /// Loads trains.json from the bundle and indexes carriages by their 12-digit EVN.
 final class Database {
     static let shared = Database()
-    let meta: TrainDB.Meta
+
+    struct Meta { let source: String; let trains: Int; let carriages: Int }
+    let meta: Meta
     private let byEVN: [String: [Carriage]]
 
     private init() {
         guard let url = Bundle.main.url(forResource: "trains", withExtension: "json"),
               let data = try? Data(contentsOf: url),
-              let db = try? JSONDecoder().decode(TrainDB.self, from: data) else {
-            self.meta = .init(source: "missing trains.json", trains: 0, carriages: 0)
+              let decoded = try? JSONDecoder().decode(RawDB.self, from: data) else {
+            self.meta = Meta(source: "missing or invalid trains.json", trains: 0, carriages: 0)
             self.byEVN = [:]
             return
         }
-        self.meta = db.meta
+        let carriages = decoded.carriages.compactMap { $0.value }
         var idx: [String: [Carriage]] = [:]
-        for c in db.carriages { idx[c.evnDigits, default: []].append(c) }
+        for c in carriages { idx[c.evnDigits, default: []].append(c) }
         self.byEVN = idx
+        // Counts are computed from the data, not trusted from the file's meta.
+        self.meta = Meta(source: "bundled",
+                         trains: Set(carriages.map { $0.train }).count,
+                         carriages: carriages.count)
     }
 
     /// All candidate carriages for a 12-digit EVN (usually one; several if the
-    /// same vehicle appears in more than one of the 48 workings).
+    /// same vehicle appears in more than one of the bundled workings).
     func lookup(evnDigits: String) -> [Carriage] { byEVN[evnDigits] ?? [] }
 }
 
@@ -74,7 +79,6 @@ struct Sighting: Identifiable {
     var id: String { evnDigits + "|" + suffix }
 
     var prettyEVN: String {
-        // "948515020063" -> "94 85 1 502 006-3" when 12 digits
         guard evnDigits.count == 12 else { return evnDigits }
         let d = Array(evnDigits)
         return "\(String(d[0...1])) \(String(d[2...3])) \(d[4]) \(String(d[5...7])) \(String(d[8...10]))-\(d[11])"
@@ -108,8 +112,6 @@ final class BeaconScanner: NSObject, ObservableObject, CBCentralManagerDelegate 
 
     func startScan() {
         guard central.state == .poweredOn else { return }
-        // Scan everything (foreground) and filter on Eddystone service data,
-        // so we catch beacons that advertise FEAA only in the service-data field.
         central.scanForPeripherals(withServices: nil,
                                    options: [CBCentralManagerScanOptionAllowDuplicatesKey: true])
         scanning = true
@@ -130,21 +132,20 @@ final class BeaconScanner: NSObject, ObservableObject, CBCentralManagerDelegate 
     static func parseEddystone(_ data: Data) -> (evn: String, suffix: String)? {
         let bytes = [UInt8](data)
         guard bytes.first == 0x00 else { return nil }      // UID frame only
-        // Drop frame-type + tx-power, keep namespace(10)+instance(6) as ASCII.
-        let idBytes = bytes.dropFirst(2)
+        let idBytes = bytes.dropFirst(2)                   // skip frame-type + tx-power
         let ascii = idBytes.compactMap { (b: UInt8) -> Character? in
             (b >= 0x20 && b < 0x7f) ? Character(UnicodeScalar(b)) : nil
         }
         let s = String(ascii)                               // e.g. "948515020063D53"
-        let evn = String(s.prefix { $0.isNumber })          // leading digits
+        let evn = String(s.prefix { $0.isNumber })
         guard evn.count >= 12 else { return nil }
         let evn12 = String(evn.prefix(12))
-        let suffix = String(s.dropFirst(evn12.count))       // "D53"
+        let suffix = String(s.dropFirst(evn12.count))
         return (evn12, suffix)
     }
 
     private func pruneAndPublish() {
-        let cutoff = Date().addingTimeInterval(-8)           // drop beacons not seen in 8s
+        let cutoff = Date().addingTimeInterval(-8)
         store = store.filter { $0.value.lastSeen > cutoff }
         sightings = store.values.sorted { $0.rssi > $1.rssi }
     }
