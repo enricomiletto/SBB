@@ -1,0 +1,10449 @@
+{
+"meta": {
+"source": "Zürich Oerlikon weekday board 2026-12-10, formations_vehicle_based (SBBP)",
+"trains": 48,
+"carriages": 1160
+},
+"carriages": [
+{
+"evnDigits": "948515020063",
+"evn": "94 85 1 502 006-3",
+"type": "ADt1(502)",
+"position": 1,
+"train": 701,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020068",
+"evn": "94 85 8 502 006-8",
+"type": "A8(502)",
+"position": 2,
+"train": 701,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020060",
+"evn": "94 85 7 502 006-0",
+"type": "A7(502)",
+"position": 3,
+"train": 701,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020062",
+"evn": "94 85 6 502 006-2",
+"type": "WRB6(502)",
+"position": 4,
+"train": 701,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020064",
+"evn": "94 85 5 502 006-4",
+"type": "B5(502)",
+"position": 5,
+"train": 701,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020067",
+"evn": "94 85 4 502 006-7",
+"type": "B4(502)",
+"position": 6,
+"train": 701,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020069",
+"evn": "94 85 3 502 006-9",
+"type": "B3(502)",
+"position": 7,
+"train": 701,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020061",
+"evn": "94 85 2 502 006-1",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 701,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515022259",
+"evn": "94 85 1 502 225-9",
+"type": "At1(502)",
+"position": 9,
+"train": 701,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585022254",
+"evn": "94 85 8 502 225-4",
+"type": "A8(502)",
+"position": 10,
+"train": 701,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575022256",
+"evn": "94 85 7 502 225-6",
+"type": "A7(502)",
+"position": 11,
+"train": 701,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565022258",
+"evn": "94 85 6 502 225-8",
+"type": "B6(502)",
+"position": 12,
+"train": 701,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555022250",
+"evn": "94 85 5 502 225-0",
+"type": "B5(502)",
+"position": 13,
+"train": 701,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545022253",
+"evn": "94 85 4 502 225-3",
+"type": "B4(502)",
+"position": 14,
+"train": 701,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535022255",
+"evn": "94 85 3 502 225-5",
+"type": "B3(502)",
+"position": 15,
+"train": 701,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525022257",
+"evn": "94 85 2 502 225-7",
+"type": "Bt2(502)",
+"position": 16,
+"train": 701,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020162",
+"evn": "94 85 1 502 016-2",
+"type": "ADt1(502)",
+"position": 1,
+"train": 703,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020162",
+"evn": "94 85 1 502 016-2",
+"type": "ADt1(502)",
+"position": 1,
+"train": 703,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020167",
+"evn": "94 85 8 502 016-7",
+"type": "A8(502)",
+"position": 2,
+"train": 703,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020167",
+"evn": "94 85 8 502 016-7",
+"type": "A8(502)",
+"position": 2,
+"train": 703,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020169",
+"evn": "94 85 7 502 016-9",
+"type": "A7(502)",
+"position": 3,
+"train": 703,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020169",
+"evn": "94 85 7 502 016-9",
+"type": "A7(502)",
+"position": 3,
+"train": 703,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020161",
+"evn": "94 85 6 502 016-1",
+"type": "WRB6(502)",
+"position": 4,
+"train": 703,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020161",
+"evn": "94 85 6 502 016-1",
+"type": "WRB6(502)",
+"position": 4,
+"train": 703,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020163",
+"evn": "94 85 5 502 016-3",
+"type": "B5(502)",
+"position": 5,
+"train": 703,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020163",
+"evn": "94 85 5 502 016-3",
+"type": "B5(502)",
+"position": 5,
+"train": 703,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020166",
+"evn": "94 85 4 502 016-6",
+"type": "B4(502)",
+"position": 6,
+"train": 703,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020166",
+"evn": "94 85 4 502 016-6",
+"type": "B4(502)",
+"position": 6,
+"train": 703,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020168",
+"evn": "94 85 3 502 016-8",
+"type": "B3(502)",
+"position": 7,
+"train": 703,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020168",
+"evn": "94 85 3 502 016-8",
+"type": "B3(502)",
+"position": 7,
+"train": 703,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020160",
+"evn": "94 85 2 502 016-0",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 703,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020160",
+"evn": "94 85 2 502 016-0",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 703,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515022184",
+"evn": "94 85 1 502 218-4",
+"type": "At1(502)",
+"position": 9,
+"train": 703,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585022189",
+"evn": "94 85 8 502 218-9",
+"type": "A8(502)",
+"position": 10,
+"train": 703,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575022181",
+"evn": "94 85 7 502 218-1",
+"type": "A7(502)",
+"position": 11,
+"train": 703,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565022183",
+"evn": "94 85 6 502 218-3",
+"type": "B6(502)",
+"position": 12,
+"train": 703,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555022185",
+"evn": "94 85 5 502 218-5",
+"type": "B5(502)",
+"position": 13,
+"train": 703,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545022188",
+"evn": "94 85 4 502 218-8",
+"type": "B4(502)",
+"position": 14,
+"train": 703,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535022180",
+"evn": "94 85 3 502 218-0",
+"type": "B3(502)",
+"position": 15,
+"train": 703,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525022182",
+"evn": "94 85 2 502 218-2",
+"type": "Bt2(502)",
+"position": 16,
+"train": 703,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020105",
+"evn": "94 85 1 502 010-5",
+"type": "ADt1(502)",
+"position": 1,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020105",
+"evn": "94 85 1 502 010-5",
+"type": "ADt1(502)",
+"position": 1,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020105",
+"evn": "94 85 1 502 010-5",
+"type": "ADt1(502)",
+"position": 1,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020100",
+"evn": "94 85 8 502 010-0",
+"type": "A8(502)",
+"position": 2,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020100",
+"evn": "94 85 8 502 010-0",
+"type": "A8(502)",
+"position": 2,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020100",
+"evn": "94 85 8 502 010-0",
+"type": "A8(502)",
+"position": 2,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020102",
+"evn": "94 85 7 502 010-2",
+"type": "A7(502)",
+"position": 3,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020102",
+"evn": "94 85 7 502 010-2",
+"type": "A7(502)",
+"position": 3,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020102",
+"evn": "94 85 7 502 010-2",
+"type": "A7(502)",
+"position": 3,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020104",
+"evn": "94 85 6 502 010-4",
+"type": "WRB6(502)",
+"position": 4,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020104",
+"evn": "94 85 6 502 010-4",
+"type": "WRB6(502)",
+"position": 4,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020104",
+"evn": "94 85 6 502 010-4",
+"type": "WRB6(502)",
+"position": 4,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020106",
+"evn": "94 85 5 502 010-6",
+"type": "B5(502)",
+"position": 5,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020106",
+"evn": "94 85 5 502 010-6",
+"type": "B5(502)",
+"position": 5,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020106",
+"evn": "94 85 5 502 010-6",
+"type": "B5(502)",
+"position": 5,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020109",
+"evn": "94 85 4 502 010-9",
+"type": "B4(502)",
+"position": 6,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020109",
+"evn": "94 85 4 502 010-9",
+"type": "B4(502)",
+"position": 6,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020109",
+"evn": "94 85 4 502 010-9",
+"type": "B4(502)",
+"position": 6,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020101",
+"evn": "94 85 3 502 010-1",
+"type": "B3(502)",
+"position": 7,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020101",
+"evn": "94 85 3 502 010-1",
+"type": "B3(502)",
+"position": 7,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020101",
+"evn": "94 85 3 502 010-1",
+"type": "B3(502)",
+"position": 7,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020103",
+"evn": "94 85 2 502 010-3",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020103",
+"evn": "94 85 2 502 010-3",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020103",
+"evn": "94 85 2 502 010-3",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515022226",
+"evn": "94 85 1 502 222-6",
+"type": "At1(502)",
+"position": 9,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515022226",
+"evn": "94 85 1 502 222-6",
+"type": "At1(502)",
+"position": 9,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515022226",
+"evn": "94 85 1 502 222-6",
+"type": "At1(502)",
+"position": 9,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585022221",
+"evn": "94 85 8 502 222-1",
+"type": "A8(502)",
+"position": 10,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585022221",
+"evn": "94 85 8 502 222-1",
+"type": "A8(502)",
+"position": 10,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585022221",
+"evn": "94 85 8 502 222-1",
+"type": "A8(502)",
+"position": 10,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575022223",
+"evn": "94 85 7 502 222-3",
+"type": "A7(502)",
+"position": 11,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575022223",
+"evn": "94 85 7 502 222-3",
+"type": "A7(502)",
+"position": 11,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575022223",
+"evn": "94 85 7 502 222-3",
+"type": "A7(502)",
+"position": 11,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565022225",
+"evn": "94 85 6 502 222-5",
+"type": "B6(502)",
+"position": 12,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565022225",
+"evn": "94 85 6 502 222-5",
+"type": "B6(502)",
+"position": 12,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565022225",
+"evn": "94 85 6 502 222-5",
+"type": "B6(502)",
+"position": 12,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555022227",
+"evn": "94 85 5 502 222-7",
+"type": "B5(502)",
+"position": 13,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555022227",
+"evn": "94 85 5 502 222-7",
+"type": "B5(502)",
+"position": 13,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555022227",
+"evn": "94 85 5 502 222-7",
+"type": "B5(502)",
+"position": 13,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545022220",
+"evn": "94 85 4 502 222-0",
+"type": "B4(502)",
+"position": 14,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545022220",
+"evn": "94 85 4 502 222-0",
+"type": "B4(502)",
+"position": 14,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545022220",
+"evn": "94 85 4 502 222-0",
+"type": "B4(502)",
+"position": 14,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535022222",
+"evn": "94 85 3 502 222-2",
+"type": "B3(502)",
+"position": 15,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535022222",
+"evn": "94 85 3 502 222-2",
+"type": "B3(502)",
+"position": 15,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535022222",
+"evn": "94 85 3 502 222-2",
+"type": "B3(502)",
+"position": 15,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525022224",
+"evn": "94 85 2 502 222-4",
+"type": "Bt2(502)",
+"position": 16,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525022224",
+"evn": "94 85 2 502 222-4",
+"type": "Bt2(502)",
+"position": 16,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525022224",
+"evn": "94 85 2 502 222-4",
+"type": "Bt2(502)",
+"position": 16,
+"train": 705,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020196",
+"evn": "94 85 1 502 019-6",
+"type": "ADt1(502)",
+"position": 1,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020196",
+"evn": "94 85 1 502 019-6",
+"type": "ADt1(502)",
+"position": 1,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020191",
+"evn": "94 85 8 502 019-1",
+"type": "A8(502)",
+"position": 2,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020191",
+"evn": "94 85 8 502 019-1",
+"type": "A8(502)",
+"position": 2,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020193",
+"evn": "94 85 7 502 019-3",
+"type": "A7(502)",
+"position": 3,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020193",
+"evn": "94 85 7 502 019-3",
+"type": "A7(502)",
+"position": 3,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020195",
+"evn": "94 85 6 502 019-5",
+"type": "WRB6(502)",
+"position": 4,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020195",
+"evn": "94 85 6 502 019-5",
+"type": "WRB6(502)",
+"position": 4,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020197",
+"evn": "94 85 5 502 019-7",
+"type": "B5(502)",
+"position": 5,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020197",
+"evn": "94 85 5 502 019-7",
+"type": "B5(502)",
+"position": 5,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020190",
+"evn": "94 85 4 502 019-0",
+"type": "B4(502)",
+"position": 6,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020190",
+"evn": "94 85 4 502 019-0",
+"type": "B4(502)",
+"position": 6,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020192",
+"evn": "94 85 3 502 019-2",
+"type": "B3(502)",
+"position": 7,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020192",
+"evn": "94 85 3 502 019-2",
+"type": "B3(502)",
+"position": 7,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020194",
+"evn": "94 85 2 502 019-4",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020194",
+"evn": "94 85 2 502 019-4",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515022267",
+"evn": "94 85 1 502 226-7",
+"type": "At1(502)",
+"position": 9,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515022267",
+"evn": "94 85 1 502 226-7",
+"type": "At1(502)",
+"position": 9,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585022262",
+"evn": "94 85 8 502 226-2",
+"type": "A8(502)",
+"position": 10,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585022262",
+"evn": "94 85 8 502 226-2",
+"type": "A8(502)",
+"position": 10,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575022264",
+"evn": "94 85 7 502 226-4",
+"type": "A7(502)",
+"position": 11,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575022264",
+"evn": "94 85 7 502 226-4",
+"type": "A7(502)",
+"position": 11,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565022266",
+"evn": "94 85 6 502 226-6",
+"type": "B6(502)",
+"position": 12,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565022266",
+"evn": "94 85 6 502 226-6",
+"type": "B6(502)",
+"position": 12,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555022268",
+"evn": "94 85 5 502 226-8",
+"type": "B5(502)",
+"position": 13,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555022268",
+"evn": "94 85 5 502 226-8",
+"type": "B5(502)",
+"position": 13,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545022261",
+"evn": "94 85 4 502 226-1",
+"type": "B4(502)",
+"position": 14,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545022261",
+"evn": "94 85 4 502 226-1",
+"type": "B4(502)",
+"position": 14,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535022263",
+"evn": "94 85 3 502 226-3",
+"type": "B3(502)",
+"position": 15,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535022263",
+"evn": "94 85 3 502 226-3",
+"type": "B3(502)",
+"position": 15,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525022265",
+"evn": "94 85 2 502 226-5",
+"type": "Bt2(502)",
+"position": 16,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525022265",
+"evn": "94 85 2 502 226-5",
+"type": "Bt2(502)",
+"position": 16,
+"train": 707,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515022150",
+"evn": "94 85 1 502 215-0",
+"type": "At1(502)",
+"position": 1,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515022150",
+"evn": "94 85 1 502 215-0",
+"type": "At1(502)",
+"position": 1,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585022155",
+"evn": "94 85 8 502 215-5",
+"type": "A8(502)",
+"position": 2,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585022155",
+"evn": "94 85 8 502 215-5",
+"type": "A8(502)",
+"position": 2,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575022157",
+"evn": "94 85 7 502 215-7",
+"type": "A7(502)",
+"position": 3,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575022157",
+"evn": "94 85 7 502 215-7",
+"type": "A7(502)",
+"position": 3,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565022159",
+"evn": "94 85 6 502 215-9",
+"type": "B6(502)",
+"position": 4,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565022159",
+"evn": "94 85 6 502 215-9",
+"type": "B6(502)",
+"position": 4,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555022151",
+"evn": "94 85 5 502 215-1",
+"type": "B5(502)",
+"position": 5,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555022151",
+"evn": "94 85 5 502 215-1",
+"type": "B5(502)",
+"position": 5,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545022154",
+"evn": "94 85 4 502 215-4",
+"type": "B4(502)",
+"position": 6,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545022154",
+"evn": "94 85 4 502 215-4",
+"type": "B4(502)",
+"position": 6,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535022156",
+"evn": "94 85 3 502 215-6",
+"type": "B3(502)",
+"position": 7,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535022156",
+"evn": "94 85 3 502 215-6",
+"type": "B3(502)",
+"position": 7,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525022158",
+"evn": "94 85 2 502 215-8",
+"type": "Bt2(502)",
+"position": 8,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525022158",
+"evn": "94 85 2 502 215-8",
+"type": "Bt2(502)",
+"position": 8,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020048",
+"evn": "94 85 1 502 004-8",
+"type": "ADt1(502)",
+"position": 9,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020048",
+"evn": "94 85 1 502 004-8",
+"type": "ADt1(502)",
+"position": 9,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020043",
+"evn": "94 85 8 502 004-3",
+"type": "A8(502)",
+"position": 10,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020043",
+"evn": "94 85 8 502 004-3",
+"type": "A8(502)",
+"position": 10,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020045",
+"evn": "94 85 7 502 004-5",
+"type": "A7(502)",
+"position": 11,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020045",
+"evn": "94 85 7 502 004-5",
+"type": "A7(502)",
+"position": 11,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020047",
+"evn": "94 85 6 502 004-7",
+"type": "WRB6(502)",
+"position": 12,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020047",
+"evn": "94 85 6 502 004-7",
+"type": "WRB6(502)",
+"position": 12,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020049",
+"evn": "94 85 5 502 004-9",
+"type": "B5(502)",
+"position": 13,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020049",
+"evn": "94 85 5 502 004-9",
+"type": "B5(502)",
+"position": 13,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020042",
+"evn": "94 85 4 502 004-2",
+"type": "B4(502)",
+"position": 14,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020042",
+"evn": "94 85 4 502 004-2",
+"type": "B4(502)",
+"position": 14,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020044",
+"evn": "94 85 3 502 004-4",
+"type": "B3(502)",
+"position": 15,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020044",
+"evn": "94 85 3 502 004-4",
+"type": "B3(502)",
+"position": 15,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020046",
+"evn": "94 85 2 502 004-6",
+"type": "Bt2(502)Fam",
+"position": 16,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020046",
+"evn": "94 85 2 502 004-6",
+"type": "Bt2(502)Fam",
+"position": 16,
+"train": 709,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525022257",
+"evn": "94 85 2 502 225-7",
+"type": "Bt2(502)",
+"position": 1,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525022257",
+"evn": "94 85 2 502 225-7",
+"type": "Bt2(502)",
+"position": 1,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535022255",
+"evn": "94 85 3 502 225-5",
+"type": "B3(502)",
+"position": 2,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535022255",
+"evn": "94 85 3 502 225-5",
+"type": "B3(502)",
+"position": 2,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545022253",
+"evn": "94 85 4 502 225-3",
+"type": "B4(502)",
+"position": 3,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545022253",
+"evn": "94 85 4 502 225-3",
+"type": "B4(502)",
+"position": 3,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555022250",
+"evn": "94 85 5 502 225-0",
+"type": "B5(502)",
+"position": 4,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555022250",
+"evn": "94 85 5 502 225-0",
+"type": "B5(502)",
+"position": 4,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565022258",
+"evn": "94 85 6 502 225-8",
+"type": "B6(502)",
+"position": 5,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565022258",
+"evn": "94 85 6 502 225-8",
+"type": "B6(502)",
+"position": 5,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575022256",
+"evn": "94 85 7 502 225-6",
+"type": "A7(502)",
+"position": 6,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575022256",
+"evn": "94 85 7 502 225-6",
+"type": "A7(502)",
+"position": 6,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585022254",
+"evn": "94 85 8 502 225-4",
+"type": "A8(502)",
+"position": 7,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585022254",
+"evn": "94 85 8 502 225-4",
+"type": "A8(502)",
+"position": 7,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515022259",
+"evn": "94 85 1 502 225-9",
+"type": "At1(502)",
+"position": 8,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515022259",
+"evn": "94 85 1 502 225-9",
+"type": "At1(502)",
+"position": 8,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525020061",
+"evn": "94 85 2 502 006-1",
+"type": "Bt2(502)Fam",
+"position": 9,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525020061",
+"evn": "94 85 2 502 006-1",
+"type": "Bt2(502)Fam",
+"position": 9,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020069",
+"evn": "94 85 3 502 006-9",
+"type": "B3(502)",
+"position": 10,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020069",
+"evn": "94 85 3 502 006-9",
+"type": "B3(502)",
+"position": 10,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020067",
+"evn": "94 85 4 502 006-7",
+"type": "B4(502)",
+"position": 11,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020067",
+"evn": "94 85 4 502 006-7",
+"type": "B4(502)",
+"position": 11,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020064",
+"evn": "94 85 5 502 006-4",
+"type": "B5(502)",
+"position": 12,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020064",
+"evn": "94 85 5 502 006-4",
+"type": "B5(502)",
+"position": 12,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020062",
+"evn": "94 85 6 502 006-2",
+"type": "WRB6(502)",
+"position": 13,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020062",
+"evn": "94 85 6 502 006-2",
+"type": "WRB6(502)",
+"position": 13,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020060",
+"evn": "94 85 7 502 006-0",
+"type": "A7(502)",
+"position": 14,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020060",
+"evn": "94 85 7 502 006-0",
+"type": "A7(502)",
+"position": 14,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020068",
+"evn": "94 85 8 502 006-8",
+"type": "A8(502)",
+"position": 15,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020068",
+"evn": "94 85 8 502 006-8",
+"type": "A8(502)",
+"position": 15,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020063",
+"evn": "94 85 1 502 006-3",
+"type": "ADt1(502)",
+"position": 16,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020063",
+"evn": "94 85 1 502 006-3",
+"type": "ADt1(502)",
+"position": 16,
+"train": 710,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020089",
+"evn": "94 85 1 502 008-9",
+"type": "ADt1(502)",
+"position": 1,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020089",
+"evn": "94 85 1 502 008-9",
+"type": "ADt1(502)",
+"position": 1,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020084",
+"evn": "94 85 8 502 008-4",
+"type": "A8(502)",
+"position": 2,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020084",
+"evn": "94 85 8 502 008-4",
+"type": "A8(502)",
+"position": 2,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020086",
+"evn": "94 85 7 502 008-6",
+"type": "A7(502)",
+"position": 3,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020086",
+"evn": "94 85 7 502 008-6",
+"type": "A7(502)",
+"position": 3,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020088",
+"evn": "94 85 6 502 008-8",
+"type": "WRB6(502)",
+"position": 4,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020088",
+"evn": "94 85 6 502 008-8",
+"type": "WRB6(502)",
+"position": 4,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020080",
+"evn": "94 85 5 502 008-0",
+"type": "B5(502)",
+"position": 5,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020080",
+"evn": "94 85 5 502 008-0",
+"type": "B5(502)",
+"position": 5,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020083",
+"evn": "94 85 4 502 008-3",
+"type": "B4(502)",
+"position": 6,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020083",
+"evn": "94 85 4 502 008-3",
+"type": "B4(502)",
+"position": 6,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020085",
+"evn": "94 85 3 502 008-5",
+"type": "B3(502)",
+"position": 7,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020085",
+"evn": "94 85 3 502 008-5",
+"type": "B3(502)",
+"position": 7,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020087",
+"evn": "94 85 2 502 008-7",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020087",
+"evn": "94 85 2 502 008-7",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020055",
+"evn": "94 85 1 502 005-5",
+"type": "ADt1(502)",
+"position": 9,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020055",
+"evn": "94 85 1 502 005-5",
+"type": "ADt1(502)",
+"position": 9,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020050",
+"evn": "94 85 8 502 005-0",
+"type": "A8(502)",
+"position": 10,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020050",
+"evn": "94 85 8 502 005-0",
+"type": "A8(502)",
+"position": 10,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020052",
+"evn": "94 85 7 502 005-2",
+"type": "A7(502)",
+"position": 11,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020052",
+"evn": "94 85 7 502 005-2",
+"type": "A7(502)",
+"position": 11,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020054",
+"evn": "94 85 6 502 005-4",
+"type": "WRB6(502)",
+"position": 12,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020054",
+"evn": "94 85 6 502 005-4",
+"type": "WRB6(502)",
+"position": 12,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020056",
+"evn": "94 85 5 502 005-6",
+"type": "B5(502)",
+"position": 13,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020056",
+"evn": "94 85 5 502 005-6",
+"type": "B5(502)",
+"position": 13,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020059",
+"evn": "94 85 4 502 005-9",
+"type": "B4(502)",
+"position": 14,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020059",
+"evn": "94 85 4 502 005-9",
+"type": "B4(502)",
+"position": 14,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020051",
+"evn": "94 85 3 502 005-1",
+"type": "B3(502)",
+"position": 15,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020051",
+"evn": "94 85 3 502 005-1",
+"type": "B3(502)",
+"position": 15,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020053",
+"evn": "94 85 2 502 005-3",
+"type": "Bt2(502)Fam",
+"position": 16,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020053",
+"evn": "94 85 2 502 005-3",
+"type": "Bt2(502)Fam",
+"position": 16,
+"train": 711,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515022184",
+"evn": "94 85 1 502 218-4",
+"type": "At1(502)",
+"position": 1,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515022184",
+"evn": "94 85 1 502 218-4",
+"type": "At1(502)",
+"position": 1,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585022189",
+"evn": "94 85 8 502 218-9",
+"type": "A8(502)",
+"position": 2,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585022189",
+"evn": "94 85 8 502 218-9",
+"type": "A8(502)",
+"position": 2,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575022181",
+"evn": "94 85 7 502 218-1",
+"type": "A7(502)",
+"position": 3,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575022181",
+"evn": "94 85 7 502 218-1",
+"type": "A7(502)",
+"position": 3,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565022183",
+"evn": "94 85 6 502 218-3",
+"type": "B6(502)",
+"position": 4,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565022183",
+"evn": "94 85 6 502 218-3",
+"type": "B6(502)",
+"position": 4,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555022185",
+"evn": "94 85 5 502 218-5",
+"type": "B5(502)",
+"position": 5,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555022185",
+"evn": "94 85 5 502 218-5",
+"type": "B5(502)",
+"position": 5,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545022188",
+"evn": "94 85 4 502 218-8",
+"type": "B4(502)",
+"position": 6,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545022188",
+"evn": "94 85 4 502 218-8",
+"type": "B4(502)",
+"position": 6,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535022180",
+"evn": "94 85 3 502 218-0",
+"type": "B3(502)",
+"position": 7,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535022180",
+"evn": "94 85 3 502 218-0",
+"type": "B3(502)",
+"position": 7,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525022182",
+"evn": "94 85 2 502 218-2",
+"type": "Bt2(502)",
+"position": 8,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525022182",
+"evn": "94 85 2 502 218-2",
+"type": "Bt2(502)",
+"position": 8,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525020160",
+"evn": "94 85 2 502 016-0",
+"type": "Bt2(502)Fam",
+"position": 9,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525020160",
+"evn": "94 85 2 502 016-0",
+"type": "Bt2(502)Fam",
+"position": 9,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020168",
+"evn": "94 85 3 502 016-8",
+"type": "B3(502)",
+"position": 10,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020168",
+"evn": "94 85 3 502 016-8",
+"type": "B3(502)",
+"position": 10,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020166",
+"evn": "94 85 4 502 016-6",
+"type": "B4(502)",
+"position": 11,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020166",
+"evn": "94 85 4 502 016-6",
+"type": "B4(502)",
+"position": 11,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020163",
+"evn": "94 85 5 502 016-3",
+"type": "B5(502)",
+"position": 12,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020163",
+"evn": "94 85 5 502 016-3",
+"type": "B5(502)",
+"position": 12,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020161",
+"evn": "94 85 6 502 016-1",
+"type": "WRB6(502)",
+"position": 13,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020161",
+"evn": "94 85 6 502 016-1",
+"type": "WRB6(502)",
+"position": 13,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020169",
+"evn": "94 85 7 502 016-9",
+"type": "A7(502)",
+"position": 14,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020169",
+"evn": "94 85 7 502 016-9",
+"type": "A7(502)",
+"position": 14,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020167",
+"evn": "94 85 8 502 016-7",
+"type": "A8(502)",
+"position": 15,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020167",
+"evn": "94 85 8 502 016-7",
+"type": "A8(502)",
+"position": 15,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020162",
+"evn": "94 85 1 502 016-2",
+"type": "ADt1(502)",
+"position": 16,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020162",
+"evn": "94 85 1 502 016-2",
+"type": "ADt1(502)",
+"position": 16,
+"train": 712,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020170",
+"evn": "94 85 1 502 017-0",
+"type": "ADt1(502)",
+"position": 1,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020170",
+"evn": "94 85 1 502 017-0",
+"type": "ADt1(502)",
+"position": 1,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020175",
+"evn": "94 85 8 502 017-5",
+"type": "A8(502)",
+"position": 2,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020175",
+"evn": "94 85 8 502 017-5",
+"type": "A8(502)",
+"position": 2,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020177",
+"evn": "94 85 7 502 017-7",
+"type": "A7(502)",
+"position": 3,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020177",
+"evn": "94 85 7 502 017-7",
+"type": "A7(502)",
+"position": 3,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020179",
+"evn": "94 85 6 502 017-9",
+"type": "WRB6(502)",
+"position": 4,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020179",
+"evn": "94 85 6 502 017-9",
+"type": "WRB6(502)",
+"position": 4,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020171",
+"evn": "94 85 5 502 017-1",
+"type": "B5(502)",
+"position": 5,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020171",
+"evn": "94 85 5 502 017-1",
+"type": "B5(502)",
+"position": 5,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020174",
+"evn": "94 85 4 502 017-4",
+"type": "B4(502)",
+"position": 6,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020174",
+"evn": "94 85 4 502 017-4",
+"type": "B4(502)",
+"position": 6,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020176",
+"evn": "94 85 3 502 017-6",
+"type": "B3(502)",
+"position": 7,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020176",
+"evn": "94 85 3 502 017-6",
+"type": "B3(502)",
+"position": 7,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020178",
+"evn": "94 85 2 502 017-8",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020178",
+"evn": "94 85 2 502 017-8",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020188",
+"evn": "94 85 1 502 018-8",
+"type": "ADt1(502)",
+"position": 9,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020188",
+"evn": "94 85 1 502 018-8",
+"type": "ADt1(502)",
+"position": 9,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020183",
+"evn": "94 85 8 502 018-3",
+"type": "A8(502)",
+"position": 10,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020183",
+"evn": "94 85 8 502 018-3",
+"type": "A8(502)",
+"position": 10,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020185",
+"evn": "94 85 7 502 018-5",
+"type": "A7(502)",
+"position": 11,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020185",
+"evn": "94 85 7 502 018-5",
+"type": "A7(502)",
+"position": 11,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020187",
+"evn": "94 85 6 502 018-7",
+"type": "WRB6(502)",
+"position": 12,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020187",
+"evn": "94 85 6 502 018-7",
+"type": "WRB6(502)",
+"position": 12,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020189",
+"evn": "94 85 5 502 018-9",
+"type": "B5(502)",
+"position": 13,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020189",
+"evn": "94 85 5 502 018-9",
+"type": "B5(502)",
+"position": 13,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020182",
+"evn": "94 85 4 502 018-2",
+"type": "B4(502)",
+"position": 14,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020182",
+"evn": "94 85 4 502 018-2",
+"type": "B4(502)",
+"position": 14,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020184",
+"evn": "94 85 3 502 018-4",
+"type": "B3(502)",
+"position": 15,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020184",
+"evn": "94 85 3 502 018-4",
+"type": "B3(502)",
+"position": 15,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020186",
+"evn": "94 85 2 502 018-6",
+"type": "Bt2(502)Fam",
+"position": 16,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020186",
+"evn": "94 85 2 502 018-6",
+"type": "Bt2(502)Fam",
+"position": 16,
+"train": 713,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525022224",
+"evn": "94 85 2 502 222-4",
+"type": "Bt2(502)",
+"position": 1,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525022224",
+"evn": "94 85 2 502 222-4",
+"type": "Bt2(502)",
+"position": 1,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535022222",
+"evn": "94 85 3 502 222-2",
+"type": "B3(502)",
+"position": 2,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535022222",
+"evn": "94 85 3 502 222-2",
+"type": "B3(502)",
+"position": 2,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545022220",
+"evn": "94 85 4 502 222-0",
+"type": "B4(502)",
+"position": 3,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545022220",
+"evn": "94 85 4 502 222-0",
+"type": "B4(502)",
+"position": 3,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555022227",
+"evn": "94 85 5 502 222-7",
+"type": "B5(502)",
+"position": 4,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555022227",
+"evn": "94 85 5 502 222-7",
+"type": "B5(502)",
+"position": 4,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565022225",
+"evn": "94 85 6 502 222-5",
+"type": "B6(502)",
+"position": 5,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565022225",
+"evn": "94 85 6 502 222-5",
+"type": "B6(502)",
+"position": 5,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575022223",
+"evn": "94 85 7 502 222-3",
+"type": "A7(502)",
+"position": 6,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575022223",
+"evn": "94 85 7 502 222-3",
+"type": "A7(502)",
+"position": 6,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585022221",
+"evn": "94 85 8 502 222-1",
+"type": "A8(502)",
+"position": 7,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585022221",
+"evn": "94 85 8 502 222-1",
+"type": "A8(502)",
+"position": 7,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515022226",
+"evn": "94 85 1 502 222-6",
+"type": "At1(502)",
+"position": 8,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515022226",
+"evn": "94 85 1 502 222-6",
+"type": "At1(502)",
+"position": 8,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525020103",
+"evn": "94 85 2 502 010-3",
+"type": "Bt2(502)Fam",
+"position": 9,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525020103",
+"evn": "94 85 2 502 010-3",
+"type": "Bt2(502)Fam",
+"position": 9,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020101",
+"evn": "94 85 3 502 010-1",
+"type": "B3(502)",
+"position": 10,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020101",
+"evn": "94 85 3 502 010-1",
+"type": "B3(502)",
+"position": 10,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020109",
+"evn": "94 85 4 502 010-9",
+"type": "B4(502)",
+"position": 11,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020109",
+"evn": "94 85 4 502 010-9",
+"type": "B4(502)",
+"position": 11,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020106",
+"evn": "94 85 5 502 010-6",
+"type": "B5(502)",
+"position": 12,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020106",
+"evn": "94 85 5 502 010-6",
+"type": "B5(502)",
+"position": 12,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020104",
+"evn": "94 85 6 502 010-4",
+"type": "WRB6(502)",
+"position": 13,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020104",
+"evn": "94 85 6 502 010-4",
+"type": "WRB6(502)",
+"position": 13,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020102",
+"evn": "94 85 7 502 010-2",
+"type": "A7(502)",
+"position": 14,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020102",
+"evn": "94 85 7 502 010-2",
+"type": "A7(502)",
+"position": 14,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020100",
+"evn": "94 85 8 502 010-0",
+"type": "A8(502)",
+"position": 15,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020100",
+"evn": "94 85 8 502 010-0",
+"type": "A8(502)",
+"position": 15,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020105",
+"evn": "94 85 1 502 010-5",
+"type": "ADt1(502)",
+"position": 16,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020105",
+"evn": "94 85 1 502 010-5",
+"type": "ADt1(502)",
+"position": 16,
+"train": 714,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020121",
+"evn": "94 85 1 502 012-1",
+"type": "ADt1(502)",
+"position": 1,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020121",
+"evn": "94 85 1 502 012-1",
+"type": "ADt1(502)",
+"position": 1,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020126",
+"evn": "94 85 8 502 012-6",
+"type": "A8(502)",
+"position": 2,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020126",
+"evn": "94 85 8 502 012-6",
+"type": "A8(502)",
+"position": 2,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020128",
+"evn": "94 85 7 502 012-8",
+"type": "A7(502)",
+"position": 3,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020128",
+"evn": "94 85 7 502 012-8",
+"type": "A7(502)",
+"position": 3,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020120",
+"evn": "94 85 6 502 012-0",
+"type": "WRB6(502)",
+"position": 4,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020120",
+"evn": "94 85 6 502 012-0",
+"type": "WRB6(502)",
+"position": 4,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020122",
+"evn": "94 85 5 502 012-2",
+"type": "B5(502)",
+"position": 5,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020122",
+"evn": "94 85 5 502 012-2",
+"type": "B5(502)",
+"position": 5,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020125",
+"evn": "94 85 4 502 012-5",
+"type": "B4(502)",
+"position": 6,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020125",
+"evn": "94 85 4 502 012-5",
+"type": "B4(502)",
+"position": 6,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020127",
+"evn": "94 85 3 502 012-7",
+"type": "B3(502)",
+"position": 7,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020127",
+"evn": "94 85 3 502 012-7",
+"type": "B3(502)",
+"position": 7,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020129",
+"evn": "94 85 2 502 012-9",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020129",
+"evn": "94 85 2 502 012-9",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020147",
+"evn": "94 85 1 502 014-7",
+"type": "ADt1(502)",
+"position": 9,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020147",
+"evn": "94 85 1 502 014-7",
+"type": "ADt1(502)",
+"position": 9,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020142",
+"evn": "94 85 8 502 014-2",
+"type": "A8(502)",
+"position": 10,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020142",
+"evn": "94 85 8 502 014-2",
+"type": "A8(502)",
+"position": 10,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020144",
+"evn": "94 85 7 502 014-4",
+"type": "A7(502)",
+"position": 11,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020144",
+"evn": "94 85 7 502 014-4",
+"type": "A7(502)",
+"position": 11,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020146",
+"evn": "94 85 6 502 014-6",
+"type": "WRB6(502)",
+"position": 12,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020146",
+"evn": "94 85 6 502 014-6",
+"type": "WRB6(502)",
+"position": 12,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020148",
+"evn": "94 85 5 502 014-8",
+"type": "B5(502)",
+"position": 13,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020148",
+"evn": "94 85 5 502 014-8",
+"type": "B5(502)",
+"position": 13,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020141",
+"evn": "94 85 4 502 014-1",
+"type": "B4(502)",
+"position": 14,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020141",
+"evn": "94 85 4 502 014-1",
+"type": "B4(502)",
+"position": 14,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020143",
+"evn": "94 85 3 502 014-3",
+"type": "B3(502)",
+"position": 15,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020143",
+"evn": "94 85 3 502 014-3",
+"type": "B3(502)",
+"position": 15,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020145",
+"evn": "94 85 2 502 014-5",
+"type": "Bt2(502)Fam",
+"position": 16,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020145",
+"evn": "94 85 2 502 014-5",
+"type": "Bt2(502)Fam",
+"position": 16,
+"train": 715,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525022265",
+"evn": "94 85 2 502 226-5",
+"type": "Bt2(502)",
+"position": 1,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525022265",
+"evn": "94 85 2 502 226-5",
+"type": "Bt2(502)",
+"position": 1,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535022263",
+"evn": "94 85 3 502 226-3",
+"type": "B3(502)",
+"position": 2,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535022263",
+"evn": "94 85 3 502 226-3",
+"type": "B3(502)",
+"position": 2,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545022261",
+"evn": "94 85 4 502 226-1",
+"type": "B4(502)",
+"position": 3,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545022261",
+"evn": "94 85 4 502 226-1",
+"type": "B4(502)",
+"position": 3,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555022268",
+"evn": "94 85 5 502 226-8",
+"type": "B5(502)",
+"position": 4,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555022268",
+"evn": "94 85 5 502 226-8",
+"type": "B5(502)",
+"position": 4,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565022266",
+"evn": "94 85 6 502 226-6",
+"type": "B6(502)",
+"position": 5,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565022266",
+"evn": "94 85 6 502 226-6",
+"type": "B6(502)",
+"position": 5,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575022264",
+"evn": "94 85 7 502 226-4",
+"type": "A7(502)",
+"position": 6,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575022264",
+"evn": "94 85 7 502 226-4",
+"type": "A7(502)",
+"position": 6,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585022262",
+"evn": "94 85 8 502 226-2",
+"type": "A8(502)",
+"position": 7,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585022262",
+"evn": "94 85 8 502 226-2",
+"type": "A8(502)",
+"position": 7,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515022267",
+"evn": "94 85 1 502 226-7",
+"type": "At1(502)",
+"position": 8,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515022267",
+"evn": "94 85 1 502 226-7",
+"type": "At1(502)",
+"position": 8,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525020194",
+"evn": "94 85 2 502 019-4",
+"type": "Bt2(502)Fam",
+"position": 9,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525020194",
+"evn": "94 85 2 502 019-4",
+"type": "Bt2(502)Fam",
+"position": 9,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020192",
+"evn": "94 85 3 502 019-2",
+"type": "B3(502)",
+"position": 10,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020192",
+"evn": "94 85 3 502 019-2",
+"type": "B3(502)",
+"position": 10,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020190",
+"evn": "94 85 4 502 019-0",
+"type": "B4(502)",
+"position": 11,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020190",
+"evn": "94 85 4 502 019-0",
+"type": "B4(502)",
+"position": 11,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020197",
+"evn": "94 85 5 502 019-7",
+"type": "B5(502)",
+"position": 12,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020197",
+"evn": "94 85 5 502 019-7",
+"type": "B5(502)",
+"position": 12,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020195",
+"evn": "94 85 6 502 019-5",
+"type": "WRB6(502)",
+"position": 13,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020195",
+"evn": "94 85 6 502 019-5",
+"type": "WRB6(502)",
+"position": 13,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020193",
+"evn": "94 85 7 502 019-3",
+"type": "A7(502)",
+"position": 14,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020193",
+"evn": "94 85 7 502 019-3",
+"type": "A7(502)",
+"position": 14,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020191",
+"evn": "94 85 8 502 019-1",
+"type": "A8(502)",
+"position": 15,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020191",
+"evn": "94 85 8 502 019-1",
+"type": "A8(502)",
+"position": 15,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020196",
+"evn": "94 85 1 502 019-6",
+"type": "ADt1(502)",
+"position": 16,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020196",
+"evn": "94 85 1 502 019-6",
+"type": "ADt1(502)",
+"position": 16,
+"train": 716,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020204",
+"evn": "94 85 1 502 020-4",
+"type": "ADt1(502)",
+"position": 1,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020204",
+"evn": "94 85 1 502 020-4",
+"type": "ADt1(502)",
+"position": 1,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020209",
+"evn": "94 85 8 502 020-9",
+"type": "A8(502)",
+"position": 2,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020209",
+"evn": "94 85 8 502 020-9",
+"type": "A8(502)",
+"position": 2,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020201",
+"evn": "94 85 7 502 020-1",
+"type": "A7(502)",
+"position": 3,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020201",
+"evn": "94 85 7 502 020-1",
+"type": "A7(502)",
+"position": 3,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020203",
+"evn": "94 85 6 502 020-3",
+"type": "WRB6(502)",
+"position": 4,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020203",
+"evn": "94 85 6 502 020-3",
+"type": "WRB6(502)",
+"position": 4,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020205",
+"evn": "94 85 5 502 020-5",
+"type": "B5(502)",
+"position": 5,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020205",
+"evn": "94 85 5 502 020-5",
+"type": "B5(502)",
+"position": 5,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020208",
+"evn": "94 85 4 502 020-8",
+"type": "B4(502)",
+"position": 6,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020208",
+"evn": "94 85 4 502 020-8",
+"type": "B4(502)",
+"position": 6,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020200",
+"evn": "94 85 3 502 020-0",
+"type": "B3(502)",
+"position": 7,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020200",
+"evn": "94 85 3 502 020-0",
+"type": "B3(502)",
+"position": 7,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020202",
+"evn": "94 85 2 502 020-2",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020202",
+"evn": "94 85 2 502 020-2",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525022232",
+"evn": "94 85 2 502 223-2",
+"type": "Bt2(502)",
+"position": 9,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525022232",
+"evn": "94 85 2 502 223-2",
+"type": "Bt2(502)",
+"position": 9,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535022230",
+"evn": "94 85 3 502 223-0",
+"type": "B3(502)",
+"position": 10,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535022230",
+"evn": "94 85 3 502 223-0",
+"type": "B3(502)",
+"position": 10,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545022238",
+"evn": "94 85 4 502 223-8",
+"type": "B4(502)",
+"position": 11,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545022238",
+"evn": "94 85 4 502 223-8",
+"type": "B4(502)",
+"position": 11,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555022235",
+"evn": "94 85 5 502 223-5",
+"type": "B5(502)",
+"position": 12,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555022235",
+"evn": "94 85 5 502 223-5",
+"type": "B5(502)",
+"position": 12,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565022233",
+"evn": "94 85 6 502 223-3",
+"type": "B6(502)",
+"position": 13,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565022233",
+"evn": "94 85 6 502 223-3",
+"type": "B6(502)",
+"position": 13,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575022231",
+"evn": "94 85 7 502 223-1",
+"type": "A7(502)",
+"position": 14,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575022231",
+"evn": "94 85 7 502 223-1",
+"type": "A7(502)",
+"position": 14,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585022239",
+"evn": "94 85 8 502 223-9",
+"type": "A8(502)",
+"position": 15,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585022239",
+"evn": "94 85 8 502 223-9",
+"type": "A8(502)",
+"position": 15,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515022234",
+"evn": "94 85 1 502 223-4",
+"type": "At1(502)",
+"position": 16,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515022234",
+"evn": "94 85 1 502 223-4",
+"type": "At1(502)",
+"position": 16,
+"train": 717,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020046",
+"evn": "94 85 2 502 004-6",
+"type": "Bt2(502)Fam",
+"position": 1,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525020046",
+"evn": "94 85 2 502 004-6",
+"type": "Bt2(502)Fam",
+"position": 1,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020044",
+"evn": "94 85 3 502 004-4",
+"type": "B3(502)",
+"position": 2,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020044",
+"evn": "94 85 3 502 004-4",
+"type": "B3(502)",
+"position": 2,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020042",
+"evn": "94 85 4 502 004-2",
+"type": "B4(502)",
+"position": 3,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020042",
+"evn": "94 85 4 502 004-2",
+"type": "B4(502)",
+"position": 3,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020049",
+"evn": "94 85 5 502 004-9",
+"type": "B5(502)",
+"position": 4,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020049",
+"evn": "94 85 5 502 004-9",
+"type": "B5(502)",
+"position": 4,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020047",
+"evn": "94 85 6 502 004-7",
+"type": "WRB6(502)",
+"position": 5,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020047",
+"evn": "94 85 6 502 004-7",
+"type": "WRB6(502)",
+"position": 5,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020045",
+"evn": "94 85 7 502 004-5",
+"type": "A7(502)",
+"position": 6,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020045",
+"evn": "94 85 7 502 004-5",
+"type": "A7(502)",
+"position": 6,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020043",
+"evn": "94 85 8 502 004-3",
+"type": "A8(502)",
+"position": 7,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020043",
+"evn": "94 85 8 502 004-3",
+"type": "A8(502)",
+"position": 7,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020048",
+"evn": "94 85 1 502 004-8",
+"type": "ADt1(502)",
+"position": 8,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020048",
+"evn": "94 85 1 502 004-8",
+"type": "ADt1(502)",
+"position": 8,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525022158",
+"evn": "94 85 2 502 215-8",
+"type": "Bt2(502)",
+"position": 9,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525022158",
+"evn": "94 85 2 502 215-8",
+"type": "Bt2(502)",
+"position": 9,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535022156",
+"evn": "94 85 3 502 215-6",
+"type": "B3(502)",
+"position": 10,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535022156",
+"evn": "94 85 3 502 215-6",
+"type": "B3(502)",
+"position": 10,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545022154",
+"evn": "94 85 4 502 215-4",
+"type": "B4(502)",
+"position": 11,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545022154",
+"evn": "94 85 4 502 215-4",
+"type": "B4(502)",
+"position": 11,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555022151",
+"evn": "94 85 5 502 215-1",
+"type": "B5(502)",
+"position": 12,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555022151",
+"evn": "94 85 5 502 215-1",
+"type": "B5(502)",
+"position": 12,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565022159",
+"evn": "94 85 6 502 215-9",
+"type": "B6(502)",
+"position": 13,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565022159",
+"evn": "94 85 6 502 215-9",
+"type": "B6(502)",
+"position": 13,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575022157",
+"evn": "94 85 7 502 215-7",
+"type": "A7(502)",
+"position": 14,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575022157",
+"evn": "94 85 7 502 215-7",
+"type": "A7(502)",
+"position": 14,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585022155",
+"evn": "94 85 8 502 215-5",
+"type": "A8(502)",
+"position": 15,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585022155",
+"evn": "94 85 8 502 215-5",
+"type": "A8(502)",
+"position": 15,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515022150",
+"evn": "94 85 1 502 215-0",
+"type": "At1(502)",
+"position": 16,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515022150",
+"evn": "94 85 1 502 215-0",
+"type": "At1(502)",
+"position": 16,
+"train": 718,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020220",
+"evn": "94 85 1 502 022-0",
+"type": "ADt1(502)",
+"position": 1,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020220",
+"evn": "94 85 1 502 022-0",
+"type": "ADt1(502)",
+"position": 1,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020225",
+"evn": "94 85 8 502 022-5",
+"type": "A8(502)",
+"position": 2,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020225",
+"evn": "94 85 8 502 022-5",
+"type": "A8(502)",
+"position": 2,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020227",
+"evn": "94 85 7 502 022-7",
+"type": "A7(502)",
+"position": 3,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020227",
+"evn": "94 85 7 502 022-7",
+"type": "A7(502)",
+"position": 3,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020229",
+"evn": "94 85 6 502 022-9",
+"type": "WRB6(502)",
+"position": 4,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020229",
+"evn": "94 85 6 502 022-9",
+"type": "WRB6(502)",
+"position": 4,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020221",
+"evn": "94 85 5 502 022-1",
+"type": "B5(502)",
+"position": 5,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020221",
+"evn": "94 85 5 502 022-1",
+"type": "B5(502)",
+"position": 5,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020224",
+"evn": "94 85 4 502 022-4",
+"type": "B4(502)",
+"position": 6,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020224",
+"evn": "94 85 4 502 022-4",
+"type": "B4(502)",
+"position": 6,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020226",
+"evn": "94 85 3 502 022-6",
+"type": "B3(502)",
+"position": 7,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020226",
+"evn": "94 85 3 502 022-6",
+"type": "B3(502)",
+"position": 7,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020228",
+"evn": "94 85 2 502 022-8",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020228",
+"evn": "94 85 2 502 022-8",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020139",
+"evn": "94 85 1 502 013-9",
+"type": "ADt1(502)",
+"position": 9,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020139",
+"evn": "94 85 1 502 013-9",
+"type": "ADt1(502)",
+"position": 9,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020134",
+"evn": "94 85 8 502 013-4",
+"type": "A8(502)",
+"position": 10,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020134",
+"evn": "94 85 8 502 013-4",
+"type": "A8(502)",
+"position": 10,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020136",
+"evn": "94 85 7 502 013-6",
+"type": "A7(502)",
+"position": 11,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020136",
+"evn": "94 85 7 502 013-6",
+"type": "A7(502)",
+"position": 11,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020138",
+"evn": "94 85 6 502 013-8",
+"type": "WRB6(502)",
+"position": 12,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020138",
+"evn": "94 85 6 502 013-8",
+"type": "WRB6(502)",
+"position": 12,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020130",
+"evn": "94 85 5 502 013-0",
+"type": "B5(502)",
+"position": 13,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020130",
+"evn": "94 85 5 502 013-0",
+"type": "B5(502)",
+"position": 13,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020133",
+"evn": "94 85 4 502 013-3",
+"type": "B4(502)",
+"position": 14,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020133",
+"evn": "94 85 4 502 013-3",
+"type": "B4(502)",
+"position": 14,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020135",
+"evn": "94 85 3 502 013-5",
+"type": "B3(502)",
+"position": 15,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020135",
+"evn": "94 85 3 502 013-5",
+"type": "B3(502)",
+"position": 15,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020137",
+"evn": "94 85 2 502 013-7",
+"type": "Bt2(502)Fam",
+"position": 16,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020137",
+"evn": "94 85 2 502 013-7",
+"type": "Bt2(502)Fam",
+"position": 16,
+"train": 719,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020053",
+"evn": "94 85 2 502 005-3",
+"type": "Bt2(502)Fam",
+"position": 1,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525020053",
+"evn": "94 85 2 502 005-3",
+"type": "Bt2(502)Fam",
+"position": 1,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020051",
+"evn": "94 85 3 502 005-1",
+"type": "B3(502)",
+"position": 2,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020051",
+"evn": "94 85 3 502 005-1",
+"type": "B3(502)",
+"position": 2,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020059",
+"evn": "94 85 4 502 005-9",
+"type": "B4(502)",
+"position": 3,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020059",
+"evn": "94 85 4 502 005-9",
+"type": "B4(502)",
+"position": 3,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020056",
+"evn": "94 85 5 502 005-6",
+"type": "B5(502)",
+"position": 4,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020056",
+"evn": "94 85 5 502 005-6",
+"type": "B5(502)",
+"position": 4,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020054",
+"evn": "94 85 6 502 005-4",
+"type": "WRB6(502)",
+"position": 5,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020054",
+"evn": "94 85 6 502 005-4",
+"type": "WRB6(502)",
+"position": 5,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020052",
+"evn": "94 85 7 502 005-2",
+"type": "A7(502)",
+"position": 6,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020052",
+"evn": "94 85 7 502 005-2",
+"type": "A7(502)",
+"position": 6,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020050",
+"evn": "94 85 8 502 005-0",
+"type": "A8(502)",
+"position": 7,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020050",
+"evn": "94 85 8 502 005-0",
+"type": "A8(502)",
+"position": 7,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020055",
+"evn": "94 85 1 502 005-5",
+"type": "ADt1(502)",
+"position": 8,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020055",
+"evn": "94 85 1 502 005-5",
+"type": "ADt1(502)",
+"position": 8,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525020087",
+"evn": "94 85 2 502 008-7",
+"type": "Bt2(502)Fam",
+"position": 9,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525020087",
+"evn": "94 85 2 502 008-7",
+"type": "Bt2(502)Fam",
+"position": 9,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020085",
+"evn": "94 85 3 502 008-5",
+"type": "B3(502)",
+"position": 10,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020085",
+"evn": "94 85 3 502 008-5",
+"type": "B3(502)",
+"position": 10,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020083",
+"evn": "94 85 4 502 008-3",
+"type": "B4(502)",
+"position": 11,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020083",
+"evn": "94 85 4 502 008-3",
+"type": "B4(502)",
+"position": 11,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020080",
+"evn": "94 85 5 502 008-0",
+"type": "B5(502)",
+"position": 12,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020080",
+"evn": "94 85 5 502 008-0",
+"type": "B5(502)",
+"position": 12,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020088",
+"evn": "94 85 6 502 008-8",
+"type": "WRB6(502)",
+"position": 13,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020088",
+"evn": "94 85 6 502 008-8",
+"type": "WRB6(502)",
+"position": 13,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020086",
+"evn": "94 85 7 502 008-6",
+"type": "A7(502)",
+"position": 14,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020086",
+"evn": "94 85 7 502 008-6",
+"type": "A7(502)",
+"position": 14,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020084",
+"evn": "94 85 8 502 008-4",
+"type": "A8(502)",
+"position": 15,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020084",
+"evn": "94 85 8 502 008-4",
+"type": "A8(502)",
+"position": 15,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020089",
+"evn": "94 85 1 502 008-9",
+"type": "ADt1(502)",
+"position": 16,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020089",
+"evn": "94 85 1 502 008-9",
+"type": "ADt1(502)",
+"position": 16,
+"train": 720,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020063",
+"evn": "94 85 1 502 006-3",
+"type": "ADt1(502)",
+"position": 1,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020063",
+"evn": "94 85 1 502 006-3",
+"type": "ADt1(502)",
+"position": 1,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020068",
+"evn": "94 85 8 502 006-8",
+"type": "A8(502)",
+"position": 2,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020068",
+"evn": "94 85 8 502 006-8",
+"type": "A8(502)",
+"position": 2,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020060",
+"evn": "94 85 7 502 006-0",
+"type": "A7(502)",
+"position": 3,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020060",
+"evn": "94 85 7 502 006-0",
+"type": "A7(502)",
+"position": 3,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020062",
+"evn": "94 85 6 502 006-2",
+"type": "WRB6(502)",
+"position": 4,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020062",
+"evn": "94 85 6 502 006-2",
+"type": "WRB6(502)",
+"position": 4,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020064",
+"evn": "94 85 5 502 006-4",
+"type": "B5(502)",
+"position": 5,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020064",
+"evn": "94 85 5 502 006-4",
+"type": "B5(502)",
+"position": 5,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020067",
+"evn": "94 85 4 502 006-7",
+"type": "B4(502)",
+"position": 6,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020067",
+"evn": "94 85 4 502 006-7",
+"type": "B4(502)",
+"position": 6,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020069",
+"evn": "94 85 3 502 006-9",
+"type": "B3(502)",
+"position": 7,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020069",
+"evn": "94 85 3 502 006-9",
+"type": "B3(502)",
+"position": 7,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020061",
+"evn": "94 85 2 502 006-1",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020061",
+"evn": "94 85 2 502 006-1",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515022259",
+"evn": "94 85 1 502 225-9",
+"type": "At1(502)",
+"position": 9,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515022259",
+"evn": "94 85 1 502 225-9",
+"type": "At1(502)",
+"position": 9,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585022254",
+"evn": "94 85 8 502 225-4",
+"type": "A8(502)",
+"position": 10,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585022254",
+"evn": "94 85 8 502 225-4",
+"type": "A8(502)",
+"position": 10,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575022256",
+"evn": "94 85 7 502 225-6",
+"type": "A7(502)",
+"position": 11,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575022256",
+"evn": "94 85 7 502 225-6",
+"type": "A7(502)",
+"position": 11,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565022258",
+"evn": "94 85 6 502 225-8",
+"type": "B6(502)",
+"position": 12,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565022258",
+"evn": "94 85 6 502 225-8",
+"type": "B6(502)",
+"position": 12,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555022250",
+"evn": "94 85 5 502 225-0",
+"type": "B5(502)",
+"position": 13,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555022250",
+"evn": "94 85 5 502 225-0",
+"type": "B5(502)",
+"position": 13,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545022253",
+"evn": "94 85 4 502 225-3",
+"type": "B4(502)",
+"position": 14,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545022253",
+"evn": "94 85 4 502 225-3",
+"type": "B4(502)",
+"position": 14,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535022255",
+"evn": "94 85 3 502 225-5",
+"type": "B3(502)",
+"position": 15,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535022255",
+"evn": "94 85 3 502 225-5",
+"type": "B3(502)",
+"position": 15,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525022257",
+"evn": "94 85 2 502 225-7",
+"type": "Bt2(502)",
+"position": 16,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525022257",
+"evn": "94 85 2 502 225-7",
+"type": "Bt2(502)",
+"position": 16,
+"train": 721,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020186",
+"evn": "94 85 2 502 018-6",
+"type": "Bt2(502)Fam",
+"position": 1,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525020186",
+"evn": "94 85 2 502 018-6",
+"type": "Bt2(502)Fam",
+"position": 1,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020184",
+"evn": "94 85 3 502 018-4",
+"type": "B3(502)",
+"position": 2,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020184",
+"evn": "94 85 3 502 018-4",
+"type": "B3(502)",
+"position": 2,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020182",
+"evn": "94 85 4 502 018-2",
+"type": "B4(502)",
+"position": 3,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020182",
+"evn": "94 85 4 502 018-2",
+"type": "B4(502)",
+"position": 3,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020189",
+"evn": "94 85 5 502 018-9",
+"type": "B5(502)",
+"position": 4,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020189",
+"evn": "94 85 5 502 018-9",
+"type": "B5(502)",
+"position": 4,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020187",
+"evn": "94 85 6 502 018-7",
+"type": "WRB6(502)",
+"position": 5,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020187",
+"evn": "94 85 6 502 018-7",
+"type": "WRB6(502)",
+"position": 5,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020185",
+"evn": "94 85 7 502 018-5",
+"type": "A7(502)",
+"position": 6,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020185",
+"evn": "94 85 7 502 018-5",
+"type": "A7(502)",
+"position": 6,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020183",
+"evn": "94 85 8 502 018-3",
+"type": "A8(502)",
+"position": 7,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020183",
+"evn": "94 85 8 502 018-3",
+"type": "A8(502)",
+"position": 7,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020188",
+"evn": "94 85 1 502 018-8",
+"type": "ADt1(502)",
+"position": 8,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020188",
+"evn": "94 85 1 502 018-8",
+"type": "ADt1(502)",
+"position": 8,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525020178",
+"evn": "94 85 2 502 017-8",
+"type": "Bt2(502)Fam",
+"position": 9,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525020178",
+"evn": "94 85 2 502 017-8",
+"type": "Bt2(502)Fam",
+"position": 9,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020176",
+"evn": "94 85 3 502 017-6",
+"type": "B3(502)",
+"position": 10,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020176",
+"evn": "94 85 3 502 017-6",
+"type": "B3(502)",
+"position": 10,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020174",
+"evn": "94 85 4 502 017-4",
+"type": "B4(502)",
+"position": 11,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020174",
+"evn": "94 85 4 502 017-4",
+"type": "B4(502)",
+"position": 11,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020171",
+"evn": "94 85 5 502 017-1",
+"type": "B5(502)",
+"position": 12,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020171",
+"evn": "94 85 5 502 017-1",
+"type": "B5(502)",
+"position": 12,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020179",
+"evn": "94 85 6 502 017-9",
+"type": "WRB6(502)",
+"position": 13,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020179",
+"evn": "94 85 6 502 017-9",
+"type": "WRB6(502)",
+"position": 13,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020177",
+"evn": "94 85 7 502 017-7",
+"type": "A7(502)",
+"position": 14,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020177",
+"evn": "94 85 7 502 017-7",
+"type": "A7(502)",
+"position": 14,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020175",
+"evn": "94 85 8 502 017-5",
+"type": "A8(502)",
+"position": 15,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020175",
+"evn": "94 85 8 502 017-5",
+"type": "A8(502)",
+"position": 15,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020170",
+"evn": "94 85 1 502 017-0",
+"type": "ADt1(502)",
+"position": 16,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020170",
+"evn": "94 85 1 502 017-0",
+"type": "ADt1(502)",
+"position": 16,
+"train": 722,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020162",
+"evn": "94 85 1 502 016-2",
+"type": "ADt1(502)",
+"position": 1,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020162",
+"evn": "94 85 1 502 016-2",
+"type": "ADt1(502)",
+"position": 1,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020167",
+"evn": "94 85 8 502 016-7",
+"type": "A8(502)",
+"position": 2,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020167",
+"evn": "94 85 8 502 016-7",
+"type": "A8(502)",
+"position": 2,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020169",
+"evn": "94 85 7 502 016-9",
+"type": "A7(502)",
+"position": 3,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020169",
+"evn": "94 85 7 502 016-9",
+"type": "A7(502)",
+"position": 3,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020161",
+"evn": "94 85 6 502 016-1",
+"type": "WRB6(502)",
+"position": 4,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020161",
+"evn": "94 85 6 502 016-1",
+"type": "WRB6(502)",
+"position": 4,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020163",
+"evn": "94 85 5 502 016-3",
+"type": "B5(502)",
+"position": 5,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020163",
+"evn": "94 85 5 502 016-3",
+"type": "B5(502)",
+"position": 5,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020166",
+"evn": "94 85 4 502 016-6",
+"type": "B4(502)",
+"position": 6,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020166",
+"evn": "94 85 4 502 016-6",
+"type": "B4(502)",
+"position": 6,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020168",
+"evn": "94 85 3 502 016-8",
+"type": "B3(502)",
+"position": 7,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020168",
+"evn": "94 85 3 502 016-8",
+"type": "B3(502)",
+"position": 7,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020160",
+"evn": "94 85 2 502 016-0",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020160",
+"evn": "94 85 2 502 016-0",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525022182",
+"evn": "94 85 2 502 218-2",
+"type": "Bt2(502)",
+"position": 9,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525022182",
+"evn": "94 85 2 502 218-2",
+"type": "Bt2(502)",
+"position": 9,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535022180",
+"evn": "94 85 3 502 218-0",
+"type": "B3(502)",
+"position": 10,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535022180",
+"evn": "94 85 3 502 218-0",
+"type": "B3(502)",
+"position": 10,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545022188",
+"evn": "94 85 4 502 218-8",
+"type": "B4(502)",
+"position": 11,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545022188",
+"evn": "94 85 4 502 218-8",
+"type": "B4(502)",
+"position": 11,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555022185",
+"evn": "94 85 5 502 218-5",
+"type": "B5(502)",
+"position": 12,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555022185",
+"evn": "94 85 5 502 218-5",
+"type": "B5(502)",
+"position": 12,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565022183",
+"evn": "94 85 6 502 218-3",
+"type": "B6(502)",
+"position": 13,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565022183",
+"evn": "94 85 6 502 218-3",
+"type": "B6(502)",
+"position": 13,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575022181",
+"evn": "94 85 7 502 218-1",
+"type": "A7(502)",
+"position": 14,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575022181",
+"evn": "94 85 7 502 218-1",
+"type": "A7(502)",
+"position": 14,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585022189",
+"evn": "94 85 8 502 218-9",
+"type": "A8(502)",
+"position": 15,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585022189",
+"evn": "94 85 8 502 218-9",
+"type": "A8(502)",
+"position": 15,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515022184",
+"evn": "94 85 1 502 218-4",
+"type": "At1(502)",
+"position": 16,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515022184",
+"evn": "94 85 1 502 218-4",
+"type": "At1(502)",
+"position": 16,
+"train": 723,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020145",
+"evn": "94 85 2 502 014-5",
+"type": "Bt2(502)Fam",
+"position": 1,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525020145",
+"evn": "94 85 2 502 014-5",
+"type": "Bt2(502)Fam",
+"position": 1,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020143",
+"evn": "94 85 3 502 014-3",
+"type": "B3(502)",
+"position": 2,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020143",
+"evn": "94 85 3 502 014-3",
+"type": "B3(502)",
+"position": 2,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020141",
+"evn": "94 85 4 502 014-1",
+"type": "B4(502)",
+"position": 3,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020141",
+"evn": "94 85 4 502 014-1",
+"type": "B4(502)",
+"position": 3,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020148",
+"evn": "94 85 5 502 014-8",
+"type": "B5(502)",
+"position": 4,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020148",
+"evn": "94 85 5 502 014-8",
+"type": "B5(502)",
+"position": 4,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020146",
+"evn": "94 85 6 502 014-6",
+"type": "WRB6(502)",
+"position": 5,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020146",
+"evn": "94 85 6 502 014-6",
+"type": "WRB6(502)",
+"position": 5,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020144",
+"evn": "94 85 7 502 014-4",
+"type": "A7(502)",
+"position": 6,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020144",
+"evn": "94 85 7 502 014-4",
+"type": "A7(502)",
+"position": 6,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020142",
+"evn": "94 85 8 502 014-2",
+"type": "A8(502)",
+"position": 7,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020142",
+"evn": "94 85 8 502 014-2",
+"type": "A8(502)",
+"position": 7,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020147",
+"evn": "94 85 1 502 014-7",
+"type": "ADt1(502)",
+"position": 8,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020147",
+"evn": "94 85 1 502 014-7",
+"type": "ADt1(502)",
+"position": 8,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525020129",
+"evn": "94 85 2 502 012-9",
+"type": "Bt2(502)Fam",
+"position": 9,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525020129",
+"evn": "94 85 2 502 012-9",
+"type": "Bt2(502)Fam",
+"position": 9,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020127",
+"evn": "94 85 3 502 012-7",
+"type": "B3(502)",
+"position": 10,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020127",
+"evn": "94 85 3 502 012-7",
+"type": "B3(502)",
+"position": 10,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020125",
+"evn": "94 85 4 502 012-5",
+"type": "B4(502)",
+"position": 11,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020125",
+"evn": "94 85 4 502 012-5",
+"type": "B4(502)",
+"position": 11,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020122",
+"evn": "94 85 5 502 012-2",
+"type": "B5(502)",
+"position": 12,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020122",
+"evn": "94 85 5 502 012-2",
+"type": "B5(502)",
+"position": 12,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020120",
+"evn": "94 85 6 502 012-0",
+"type": "WRB6(502)",
+"position": 13,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020120",
+"evn": "94 85 6 502 012-0",
+"type": "WRB6(502)",
+"position": 13,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020128",
+"evn": "94 85 7 502 012-8",
+"type": "A7(502)",
+"position": 14,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020128",
+"evn": "94 85 7 502 012-8",
+"type": "A7(502)",
+"position": 14,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020126",
+"evn": "94 85 8 502 012-6",
+"type": "A8(502)",
+"position": 15,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020126",
+"evn": "94 85 8 502 012-6",
+"type": "A8(502)",
+"position": 15,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020121",
+"evn": "94 85 1 502 012-1",
+"type": "ADt1(502)",
+"position": 16,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020121",
+"evn": "94 85 1 502 012-1",
+"type": "ADt1(502)",
+"position": 16,
+"train": 724,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020105",
+"evn": "94 85 1 502 010-5",
+"type": "ADt1(502)",
+"position": 1,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020105",
+"evn": "94 85 1 502 010-5",
+"type": "ADt1(502)",
+"position": 1,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020100",
+"evn": "94 85 8 502 010-0",
+"type": "A8(502)",
+"position": 2,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020100",
+"evn": "94 85 8 502 010-0",
+"type": "A8(502)",
+"position": 2,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020102",
+"evn": "94 85 7 502 010-2",
+"type": "A7(502)",
+"position": 3,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020102",
+"evn": "94 85 7 502 010-2",
+"type": "A7(502)",
+"position": 3,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020104",
+"evn": "94 85 6 502 010-4",
+"type": "WRB6(502)",
+"position": 4,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020104",
+"evn": "94 85 6 502 010-4",
+"type": "WRB6(502)",
+"position": 4,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020106",
+"evn": "94 85 5 502 010-6",
+"type": "B5(502)",
+"position": 5,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020106",
+"evn": "94 85 5 502 010-6",
+"type": "B5(502)",
+"position": 5,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020109",
+"evn": "94 85 4 502 010-9",
+"type": "B4(502)",
+"position": 6,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020109",
+"evn": "94 85 4 502 010-9",
+"type": "B4(502)",
+"position": 6,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020101",
+"evn": "94 85 3 502 010-1",
+"type": "B3(502)",
+"position": 7,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020101",
+"evn": "94 85 3 502 010-1",
+"type": "B3(502)",
+"position": 7,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020103",
+"evn": "94 85 2 502 010-3",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020103",
+"evn": "94 85 2 502 010-3",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515022226",
+"evn": "94 85 1 502 222-6",
+"type": "At1(502)",
+"position": 9,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515022226",
+"evn": "94 85 1 502 222-6",
+"type": "At1(502)",
+"position": 9,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585022221",
+"evn": "94 85 8 502 222-1",
+"type": "A8(502)",
+"position": 10,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585022221",
+"evn": "94 85 8 502 222-1",
+"type": "A8(502)",
+"position": 10,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575022223",
+"evn": "94 85 7 502 222-3",
+"type": "A7(502)",
+"position": 11,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575022223",
+"evn": "94 85 7 502 222-3",
+"type": "A7(502)",
+"position": 11,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565022225",
+"evn": "94 85 6 502 222-5",
+"type": "B6(502)",
+"position": 12,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565022225",
+"evn": "94 85 6 502 222-5",
+"type": "B6(502)",
+"position": 12,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555022227",
+"evn": "94 85 5 502 222-7",
+"type": "B5(502)",
+"position": 13,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555022227",
+"evn": "94 85 5 502 222-7",
+"type": "B5(502)",
+"position": 13,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545022220",
+"evn": "94 85 4 502 222-0",
+"type": "B4(502)",
+"position": 14,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545022220",
+"evn": "94 85 4 502 222-0",
+"type": "B4(502)",
+"position": 14,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535022222",
+"evn": "94 85 3 502 222-2",
+"type": "B3(502)",
+"position": 15,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535022222",
+"evn": "94 85 3 502 222-2",
+"type": "B3(502)",
+"position": 15,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525022224",
+"evn": "94 85 2 502 222-4",
+"type": "Bt2(502)",
+"position": 16,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525022224",
+"evn": "94 85 2 502 222-4",
+"type": "Bt2(502)",
+"position": 16,
+"train": 725,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515022234",
+"evn": "94 85 1 502 223-4",
+"type": "At1(502)",
+"position": 1,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515022234",
+"evn": "94 85 1 502 223-4",
+"type": "At1(502)",
+"position": 1,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585022239",
+"evn": "94 85 8 502 223-9",
+"type": "A8(502)",
+"position": 2,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585022239",
+"evn": "94 85 8 502 223-9",
+"type": "A8(502)",
+"position": 2,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575022231",
+"evn": "94 85 7 502 223-1",
+"type": "A7(502)",
+"position": 3,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575022231",
+"evn": "94 85 7 502 223-1",
+"type": "A7(502)",
+"position": 3,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565022233",
+"evn": "94 85 6 502 223-3",
+"type": "B6(502)",
+"position": 4,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565022233",
+"evn": "94 85 6 502 223-3",
+"type": "B6(502)",
+"position": 4,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555022235",
+"evn": "94 85 5 502 223-5",
+"type": "B5(502)",
+"position": 5,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555022235",
+"evn": "94 85 5 502 223-5",
+"type": "B5(502)",
+"position": 5,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545022238",
+"evn": "94 85 4 502 223-8",
+"type": "B4(502)",
+"position": 6,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545022238",
+"evn": "94 85 4 502 223-8",
+"type": "B4(502)",
+"position": 6,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535022230",
+"evn": "94 85 3 502 223-0",
+"type": "B3(502)",
+"position": 7,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535022230",
+"evn": "94 85 3 502 223-0",
+"type": "B3(502)",
+"position": 7,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525022232",
+"evn": "94 85 2 502 223-2",
+"type": "Bt2(502)",
+"position": 8,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525022232",
+"evn": "94 85 2 502 223-2",
+"type": "Bt2(502)",
+"position": 8,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525020202",
+"evn": "94 85 2 502 020-2",
+"type": "Bt2(502)Fam",
+"position": 9,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525020202",
+"evn": "94 85 2 502 020-2",
+"type": "Bt2(502)Fam",
+"position": 9,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020200",
+"evn": "94 85 3 502 020-0",
+"type": "B3(502)",
+"position": 10,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020200",
+"evn": "94 85 3 502 020-0",
+"type": "B3(502)",
+"position": 10,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020208",
+"evn": "94 85 4 502 020-8",
+"type": "B4(502)",
+"position": 11,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020208",
+"evn": "94 85 4 502 020-8",
+"type": "B4(502)",
+"position": 11,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020205",
+"evn": "94 85 5 502 020-5",
+"type": "B5(502)",
+"position": 12,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020205",
+"evn": "94 85 5 502 020-5",
+"type": "B5(502)",
+"position": 12,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020203",
+"evn": "94 85 6 502 020-3",
+"type": "WRB6(502)",
+"position": 13,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020203",
+"evn": "94 85 6 502 020-3",
+"type": "WRB6(502)",
+"position": 13,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020201",
+"evn": "94 85 7 502 020-1",
+"type": "A7(502)",
+"position": 14,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020201",
+"evn": "94 85 7 502 020-1",
+"type": "A7(502)",
+"position": 14,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020209",
+"evn": "94 85 8 502 020-9",
+"type": "A8(502)",
+"position": 15,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020209",
+"evn": "94 85 8 502 020-9",
+"type": "A8(502)",
+"position": 15,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020204",
+"evn": "94 85 1 502 020-4",
+"type": "ADt1(502)",
+"position": 16,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020204",
+"evn": "94 85 1 502 020-4",
+"type": "ADt1(502)",
+"position": 16,
+"train": 726,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020196",
+"evn": "94 85 1 502 019-6",
+"type": "ADt1(502)",
+"position": 1,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020196",
+"evn": "94 85 1 502 019-6",
+"type": "ADt1(502)",
+"position": 1,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020191",
+"evn": "94 85 8 502 019-1",
+"type": "A8(502)",
+"position": 2,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020191",
+"evn": "94 85 8 502 019-1",
+"type": "A8(502)",
+"position": 2,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020193",
+"evn": "94 85 7 502 019-3",
+"type": "A7(502)",
+"position": 3,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020193",
+"evn": "94 85 7 502 019-3",
+"type": "A7(502)",
+"position": 3,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020195",
+"evn": "94 85 6 502 019-5",
+"type": "WRB6(502)",
+"position": 4,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020195",
+"evn": "94 85 6 502 019-5",
+"type": "WRB6(502)",
+"position": 4,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020197",
+"evn": "94 85 5 502 019-7",
+"type": "B5(502)",
+"position": 5,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020197",
+"evn": "94 85 5 502 019-7",
+"type": "B5(502)",
+"position": 5,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020190",
+"evn": "94 85 4 502 019-0",
+"type": "B4(502)",
+"position": 6,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020190",
+"evn": "94 85 4 502 019-0",
+"type": "B4(502)",
+"position": 6,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020192",
+"evn": "94 85 3 502 019-2",
+"type": "B3(502)",
+"position": 7,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020192",
+"evn": "94 85 3 502 019-2",
+"type": "B3(502)",
+"position": 7,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020194",
+"evn": "94 85 2 502 019-4",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020194",
+"evn": "94 85 2 502 019-4",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515022267",
+"evn": "94 85 1 502 226-7",
+"type": "At1(502)",
+"position": 9,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515022267",
+"evn": "94 85 1 502 226-7",
+"type": "At1(502)",
+"position": 9,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585022262",
+"evn": "94 85 8 502 226-2",
+"type": "A8(502)",
+"position": 10,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585022262",
+"evn": "94 85 8 502 226-2",
+"type": "A8(502)",
+"position": 10,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575022264",
+"evn": "94 85 7 502 226-4",
+"type": "A7(502)",
+"position": 11,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575022264",
+"evn": "94 85 7 502 226-4",
+"type": "A7(502)",
+"position": 11,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565022266",
+"evn": "94 85 6 502 226-6",
+"type": "B6(502)",
+"position": 12,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565022266",
+"evn": "94 85 6 502 226-6",
+"type": "B6(502)",
+"position": 12,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555022268",
+"evn": "94 85 5 502 226-8",
+"type": "B5(502)",
+"position": 13,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555022268",
+"evn": "94 85 5 502 226-8",
+"type": "B5(502)",
+"position": 13,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545022261",
+"evn": "94 85 4 502 226-1",
+"type": "B4(502)",
+"position": 14,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545022261",
+"evn": "94 85 4 502 226-1",
+"type": "B4(502)",
+"position": 14,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535022263",
+"evn": "94 85 3 502 226-3",
+"type": "B3(502)",
+"position": 15,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535022263",
+"evn": "94 85 3 502 226-3",
+"type": "B3(502)",
+"position": 15,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525022265",
+"evn": "94 85 2 502 226-5",
+"type": "Bt2(502)",
+"position": 16,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525022265",
+"evn": "94 85 2 502 226-5",
+"type": "Bt2(502)",
+"position": 16,
+"train": 727,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020137",
+"evn": "94 85 2 502 013-7",
+"type": "Bt2(502)Fam",
+"position": 1,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525020137",
+"evn": "94 85 2 502 013-7",
+"type": "Bt2(502)Fam",
+"position": 1,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020135",
+"evn": "94 85 3 502 013-5",
+"type": "B3(502)",
+"position": 2,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020135",
+"evn": "94 85 3 502 013-5",
+"type": "B3(502)",
+"position": 2,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020133",
+"evn": "94 85 4 502 013-3",
+"type": "B4(502)",
+"position": 3,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020133",
+"evn": "94 85 4 502 013-3",
+"type": "B4(502)",
+"position": 3,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020130",
+"evn": "94 85 5 502 013-0",
+"type": "B5(502)",
+"position": 4,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020130",
+"evn": "94 85 5 502 013-0",
+"type": "B5(502)",
+"position": 4,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020138",
+"evn": "94 85 6 502 013-8",
+"type": "WRB6(502)",
+"position": 5,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020138",
+"evn": "94 85 6 502 013-8",
+"type": "WRB6(502)",
+"position": 5,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020136",
+"evn": "94 85 7 502 013-6",
+"type": "A7(502)",
+"position": 6,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020136",
+"evn": "94 85 7 502 013-6",
+"type": "A7(502)",
+"position": 6,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020134",
+"evn": "94 85 8 502 013-4",
+"type": "A8(502)",
+"position": 7,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020134",
+"evn": "94 85 8 502 013-4",
+"type": "A8(502)",
+"position": 7,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020139",
+"evn": "94 85 1 502 013-9",
+"type": "ADt1(502)",
+"position": 8,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020139",
+"evn": "94 85 1 502 013-9",
+"type": "ADt1(502)",
+"position": 8,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525020228",
+"evn": "94 85 2 502 022-8",
+"type": "Bt2(502)Fam",
+"position": 9,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525020228",
+"evn": "94 85 2 502 022-8",
+"type": "Bt2(502)Fam",
+"position": 9,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020226",
+"evn": "94 85 3 502 022-6",
+"type": "B3(502)",
+"position": 10,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020226",
+"evn": "94 85 3 502 022-6",
+"type": "B3(502)",
+"position": 10,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020224",
+"evn": "94 85 4 502 022-4",
+"type": "B4(502)",
+"position": 11,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020224",
+"evn": "94 85 4 502 022-4",
+"type": "B4(502)",
+"position": 11,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020221",
+"evn": "94 85 5 502 022-1",
+"type": "B5(502)",
+"position": 12,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020221",
+"evn": "94 85 5 502 022-1",
+"type": "B5(502)",
+"position": 12,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020229",
+"evn": "94 85 6 502 022-9",
+"type": "WRB6(502)",
+"position": 13,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020229",
+"evn": "94 85 6 502 022-9",
+"type": "WRB6(502)",
+"position": 13,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020227",
+"evn": "94 85 7 502 022-7",
+"type": "A7(502)",
+"position": 14,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020227",
+"evn": "94 85 7 502 022-7",
+"type": "A7(502)",
+"position": 14,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020225",
+"evn": "94 85 8 502 022-5",
+"type": "A8(502)",
+"position": 15,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020225",
+"evn": "94 85 8 502 022-5",
+"type": "A8(502)",
+"position": 15,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020220",
+"evn": "94 85 1 502 022-0",
+"type": "ADt1(502)",
+"position": 16,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020220",
+"evn": "94 85 1 502 022-0",
+"type": "ADt1(502)",
+"position": 16,
+"train": 728,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515022150",
+"evn": "94 85 1 502 215-0",
+"type": "At1(502)",
+"position": 1,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515022150",
+"evn": "94 85 1 502 215-0",
+"type": "At1(502)",
+"position": 1,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585022155",
+"evn": "94 85 8 502 215-5",
+"type": "A8(502)",
+"position": 2,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585022155",
+"evn": "94 85 8 502 215-5",
+"type": "A8(502)",
+"position": 2,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575022157",
+"evn": "94 85 7 502 215-7",
+"type": "A7(502)",
+"position": 3,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575022157",
+"evn": "94 85 7 502 215-7",
+"type": "A7(502)",
+"position": 3,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565022159",
+"evn": "94 85 6 502 215-9",
+"type": "B6(502)",
+"position": 4,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565022159",
+"evn": "94 85 6 502 215-9",
+"type": "B6(502)",
+"position": 4,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555022151",
+"evn": "94 85 5 502 215-1",
+"type": "B5(502)",
+"position": 5,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555022151",
+"evn": "94 85 5 502 215-1",
+"type": "B5(502)",
+"position": 5,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545022154",
+"evn": "94 85 4 502 215-4",
+"type": "B4(502)",
+"position": 6,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545022154",
+"evn": "94 85 4 502 215-4",
+"type": "B4(502)",
+"position": 6,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535022156",
+"evn": "94 85 3 502 215-6",
+"type": "B3(502)",
+"position": 7,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535022156",
+"evn": "94 85 3 502 215-6",
+"type": "B3(502)",
+"position": 7,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525022158",
+"evn": "94 85 2 502 215-8",
+"type": "Bt2(502)",
+"position": 8,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525022158",
+"evn": "94 85 2 502 215-8",
+"type": "Bt2(502)",
+"position": 8,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020048",
+"evn": "94 85 1 502 004-8",
+"type": "ADt1(502)",
+"position": 9,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020048",
+"evn": "94 85 1 502 004-8",
+"type": "ADt1(502)",
+"position": 9,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020043",
+"evn": "94 85 8 502 004-3",
+"type": "A8(502)",
+"position": 10,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020043",
+"evn": "94 85 8 502 004-3",
+"type": "A8(502)",
+"position": 10,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020045",
+"evn": "94 85 7 502 004-5",
+"type": "A7(502)",
+"position": 11,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020045",
+"evn": "94 85 7 502 004-5",
+"type": "A7(502)",
+"position": 11,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020047",
+"evn": "94 85 6 502 004-7",
+"type": "WRB6(502)",
+"position": 12,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020047",
+"evn": "94 85 6 502 004-7",
+"type": "WRB6(502)",
+"position": 12,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020049",
+"evn": "94 85 5 502 004-9",
+"type": "B5(502)",
+"position": 13,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020049",
+"evn": "94 85 5 502 004-9",
+"type": "B5(502)",
+"position": 13,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020042",
+"evn": "94 85 4 502 004-2",
+"type": "B4(502)",
+"position": 14,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020042",
+"evn": "94 85 4 502 004-2",
+"type": "B4(502)",
+"position": 14,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020044",
+"evn": "94 85 3 502 004-4",
+"type": "B3(502)",
+"position": 15,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020044",
+"evn": "94 85 3 502 004-4",
+"type": "B3(502)",
+"position": 15,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020046",
+"evn": "94 85 2 502 004-6",
+"type": "Bt2(502)Fam",
+"position": 16,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020046",
+"evn": "94 85 2 502 004-6",
+"type": "Bt2(502)Fam",
+"position": 16,
+"train": 729,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525022257",
+"evn": "94 85 2 502 225-7",
+"type": "Bt2(502)",
+"position": 1,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525022257",
+"evn": "94 85 2 502 225-7",
+"type": "Bt2(502)",
+"position": 1,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535022255",
+"evn": "94 85 3 502 225-5",
+"type": "B3(502)",
+"position": 2,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535022255",
+"evn": "94 85 3 502 225-5",
+"type": "B3(502)",
+"position": 2,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545022253",
+"evn": "94 85 4 502 225-3",
+"type": "B4(502)",
+"position": 3,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545022253",
+"evn": "94 85 4 502 225-3",
+"type": "B4(502)",
+"position": 3,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555022250",
+"evn": "94 85 5 502 225-0",
+"type": "B5(502)",
+"position": 4,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555022250",
+"evn": "94 85 5 502 225-0",
+"type": "B5(502)",
+"position": 4,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565022258",
+"evn": "94 85 6 502 225-8",
+"type": "B6(502)",
+"position": 5,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565022258",
+"evn": "94 85 6 502 225-8",
+"type": "B6(502)",
+"position": 5,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575022256",
+"evn": "94 85 7 502 225-6",
+"type": "A7(502)",
+"position": 6,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575022256",
+"evn": "94 85 7 502 225-6",
+"type": "A7(502)",
+"position": 6,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585022254",
+"evn": "94 85 8 502 225-4",
+"type": "A8(502)",
+"position": 7,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585022254",
+"evn": "94 85 8 502 225-4",
+"type": "A8(502)",
+"position": 7,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515022259",
+"evn": "94 85 1 502 225-9",
+"type": "At1(502)",
+"position": 8,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515022259",
+"evn": "94 85 1 502 225-9",
+"type": "At1(502)",
+"position": 8,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525020061",
+"evn": "94 85 2 502 006-1",
+"type": "Bt2(502)Fam",
+"position": 9,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948525020061",
+"evn": "94 85 2 502 006-1",
+"type": "Bt2(502)Fam",
+"position": 9,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020069",
+"evn": "94 85 3 502 006-9",
+"type": "B3(502)",
+"position": 10,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948535020069",
+"evn": "94 85 3 502 006-9",
+"type": "B3(502)",
+"position": 10,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020067",
+"evn": "94 85 4 502 006-7",
+"type": "B4(502)",
+"position": 11,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948545020067",
+"evn": "94 85 4 502 006-7",
+"type": "B4(502)",
+"position": 11,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020064",
+"evn": "94 85 5 502 006-4",
+"type": "B5(502)",
+"position": 12,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948555020064",
+"evn": "94 85 5 502 006-4",
+"type": "B5(502)",
+"position": 12,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020062",
+"evn": "94 85 6 502 006-2",
+"type": "WRB6(502)",
+"position": 13,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948565020062",
+"evn": "94 85 6 502 006-2",
+"type": "WRB6(502)",
+"position": 13,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020060",
+"evn": "94 85 7 502 006-0",
+"type": "A7(502)",
+"position": 14,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948575020060",
+"evn": "94 85 7 502 006-0",
+"type": "A7(502)",
+"position": 14,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020068",
+"evn": "94 85 8 502 006-8",
+"type": "A8(502)",
+"position": 15,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948585020068",
+"evn": "94 85 8 502 006-8",
+"type": "A8(502)",
+"position": 15,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020063",
+"evn": "94 85 1 502 006-3",
+"type": "ADt1(502)",
+"position": 16,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020063",
+"evn": "94 85 1 502 006-3",
+"type": "ADt1(502)",
+"position": 16,
+"train": 730,
+"line": "IC1",
+"destination": "Genève-Aéroport"
+},
+{
+"evnDigits": "948515020089",
+"evn": "94 85 1 502 008-9",
+"type": "ADt1(502)",
+"position": 1,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020089",
+"evn": "94 85 1 502 008-9",
+"type": "ADt1(502)",
+"position": 1,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020084",
+"evn": "94 85 8 502 008-4",
+"type": "A8(502)",
+"position": 2,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020084",
+"evn": "94 85 8 502 008-4",
+"type": "A8(502)",
+"position": 2,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020086",
+"evn": "94 85 7 502 008-6",
+"type": "A7(502)",
+"position": 3,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020086",
+"evn": "94 85 7 502 008-6",
+"type": "A7(502)",
+"position": 3,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020088",
+"evn": "94 85 6 502 008-8",
+"type": "WRB6(502)",
+"position": 4,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020088",
+"evn": "94 85 6 502 008-8",
+"type": "WRB6(502)",
+"position": 4,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020080",
+"evn": "94 85 5 502 008-0",
+"type": "B5(502)",
+"position": 5,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020080",
+"evn": "94 85 5 502 008-0",
+"type": "B5(502)",
+"position": 5,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020083",
+"evn": "94 85 4 502 008-3",
+"type": "B4(502)",
+"position": 6,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020083",
+"evn": "94 85 4 502 008-3",
+"type": "B4(502)",
+"position": 6,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020085",
+"evn": "94 85 3 502 008-5",
+"type": "B3(502)",
+"position": 7,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020085",
+"evn": "94 85 3 502 008-5",
+"type": "B3(502)",
+"position": 7,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020087",
+"evn": "94 85 2 502 008-7",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020087",
+"evn": "94 85 2 502 008-7",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020055",
+"evn": "94 85 1 502 005-5",
+"type": "ADt1(502)",
+"position": 9,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020055",
+"evn": "94 85 1 502 005-5",
+"type": "ADt1(502)",
+"position": 9,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020050",
+"evn": "94 85 8 502 005-0",
+"type": "A8(502)",
+"position": 10,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020050",
+"evn": "94 85 8 502 005-0",
+"type": "A8(502)",
+"position": 10,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020052",
+"evn": "94 85 7 502 005-2",
+"type": "A7(502)",
+"position": 11,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020052",
+"evn": "94 85 7 502 005-2",
+"type": "A7(502)",
+"position": 11,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020054",
+"evn": "94 85 6 502 005-4",
+"type": "WRB6(502)",
+"position": 12,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020054",
+"evn": "94 85 6 502 005-4",
+"type": "WRB6(502)",
+"position": 12,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020056",
+"evn": "94 85 5 502 005-6",
+"type": "B5(502)",
+"position": 13,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020056",
+"evn": "94 85 5 502 005-6",
+"type": "B5(502)",
+"position": 13,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020059",
+"evn": "94 85 4 502 005-9",
+"type": "B4(502)",
+"position": 14,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020059",
+"evn": "94 85 4 502 005-9",
+"type": "B4(502)",
+"position": 14,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020051",
+"evn": "94 85 3 502 005-1",
+"type": "B3(502)",
+"position": 15,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020051",
+"evn": "94 85 3 502 005-1",
+"type": "B3(502)",
+"position": 15,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020053",
+"evn": "94 85 2 502 005-3",
+"type": "Bt2(502)Fam",
+"position": 16,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020053",
+"evn": "94 85 2 502 005-3",
+"type": "Bt2(502)Fam",
+"position": 16,
+"train": 731,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515022184",
+"evn": "94 85 1 502 218-4",
+"type": "At1(502)",
+"position": 1,
+"train": 732,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948585022189",
+"evn": "94 85 8 502 218-9",
+"type": "A8(502)",
+"position": 2,
+"train": 732,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948575022181",
+"evn": "94 85 7 502 218-1",
+"type": "A7(502)",
+"position": 3,
+"train": 732,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948565022183",
+"evn": "94 85 6 502 218-3",
+"type": "B6(502)",
+"position": 4,
+"train": 732,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948555022185",
+"evn": "94 85 5 502 218-5",
+"type": "B5(502)",
+"position": 5,
+"train": 732,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948545022188",
+"evn": "94 85 4 502 218-8",
+"type": "B4(502)",
+"position": 6,
+"train": 732,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948535022180",
+"evn": "94 85 3 502 218-0",
+"type": "B3(502)",
+"position": 7,
+"train": 732,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948525022182",
+"evn": "94 85 2 502 218-2",
+"type": "Bt2(502)",
+"position": 8,
+"train": 732,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948525020160",
+"evn": "94 85 2 502 016-0",
+"type": "Bt2(502)Fam",
+"position": 9,
+"train": 732,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948535020168",
+"evn": "94 85 3 502 016-8",
+"type": "B3(502)",
+"position": 10,
+"train": 732,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948545020166",
+"evn": "94 85 4 502 016-6",
+"type": "B4(502)",
+"position": 11,
+"train": 732,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948555020163",
+"evn": "94 85 5 502 016-3",
+"type": "B5(502)",
+"position": 12,
+"train": 732,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948565020161",
+"evn": "94 85 6 502 016-1",
+"type": "WRB6(502)",
+"position": 13,
+"train": 732,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948575020169",
+"evn": "94 85 7 502 016-9",
+"type": "A7(502)",
+"position": 14,
+"train": 732,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948585020167",
+"evn": "94 85 8 502 016-7",
+"type": "A8(502)",
+"position": 15,
+"train": 732,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948515020162",
+"evn": "94 85 1 502 016-2",
+"type": "ADt1(502)",
+"position": 16,
+"train": 732,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948515020170",
+"evn": "94 85 1 502 017-0",
+"type": "ADt1(502)",
+"position": 1,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020170",
+"evn": "94 85 1 502 017-0",
+"type": "ADt1(502)",
+"position": 1,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020170",
+"evn": "94 85 1 502 017-0",
+"type": "ADt1(502)",
+"position": 1,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020175",
+"evn": "94 85 8 502 017-5",
+"type": "A8(502)",
+"position": 2,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020175",
+"evn": "94 85 8 502 017-5",
+"type": "A8(502)",
+"position": 2,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020175",
+"evn": "94 85 8 502 017-5",
+"type": "A8(502)",
+"position": 2,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020177",
+"evn": "94 85 7 502 017-7",
+"type": "A7(502)",
+"position": 3,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020177",
+"evn": "94 85 7 502 017-7",
+"type": "A7(502)",
+"position": 3,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020177",
+"evn": "94 85 7 502 017-7",
+"type": "A7(502)",
+"position": 3,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020179",
+"evn": "94 85 6 502 017-9",
+"type": "WRB6(502)",
+"position": 4,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020179",
+"evn": "94 85 6 502 017-9",
+"type": "WRB6(502)",
+"position": 4,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020179",
+"evn": "94 85 6 502 017-9",
+"type": "WRB6(502)",
+"position": 4,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020171",
+"evn": "94 85 5 502 017-1",
+"type": "B5(502)",
+"position": 5,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020171",
+"evn": "94 85 5 502 017-1",
+"type": "B5(502)",
+"position": 5,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020171",
+"evn": "94 85 5 502 017-1",
+"type": "B5(502)",
+"position": 5,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020174",
+"evn": "94 85 4 502 017-4",
+"type": "B4(502)",
+"position": 6,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020174",
+"evn": "94 85 4 502 017-4",
+"type": "B4(502)",
+"position": 6,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020174",
+"evn": "94 85 4 502 017-4",
+"type": "B4(502)",
+"position": 6,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020176",
+"evn": "94 85 3 502 017-6",
+"type": "B3(502)",
+"position": 7,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020176",
+"evn": "94 85 3 502 017-6",
+"type": "B3(502)",
+"position": 7,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020176",
+"evn": "94 85 3 502 017-6",
+"type": "B3(502)",
+"position": 7,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020178",
+"evn": "94 85 2 502 017-8",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020178",
+"evn": "94 85 2 502 017-8",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020178",
+"evn": "94 85 2 502 017-8",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020188",
+"evn": "94 85 1 502 018-8",
+"type": "ADt1(502)",
+"position": 9,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020188",
+"evn": "94 85 1 502 018-8",
+"type": "ADt1(502)",
+"position": 9,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020183",
+"evn": "94 85 8 502 018-3",
+"type": "A8(502)",
+"position": 10,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020183",
+"evn": "94 85 8 502 018-3",
+"type": "A8(502)",
+"position": 10,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020185",
+"evn": "94 85 7 502 018-5",
+"type": "A7(502)",
+"position": 11,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020185",
+"evn": "94 85 7 502 018-5",
+"type": "A7(502)",
+"position": 11,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020187",
+"evn": "94 85 6 502 018-7",
+"type": "WRB6(502)",
+"position": 12,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020187",
+"evn": "94 85 6 502 018-7",
+"type": "WRB6(502)",
+"position": 12,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020189",
+"evn": "94 85 5 502 018-9",
+"type": "B5(502)",
+"position": 13,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020189",
+"evn": "94 85 5 502 018-9",
+"type": "B5(502)",
+"position": 13,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020182",
+"evn": "94 85 4 502 018-2",
+"type": "B4(502)",
+"position": 14,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020182",
+"evn": "94 85 4 502 018-2",
+"type": "B4(502)",
+"position": 14,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020184",
+"evn": "94 85 3 502 018-4",
+"type": "B3(502)",
+"position": 15,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020184",
+"evn": "94 85 3 502 018-4",
+"type": "B3(502)",
+"position": 15,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020186",
+"evn": "94 85 2 502 018-6",
+"type": "Bt2(502)Fam",
+"position": 16,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020186",
+"evn": "94 85 2 502 018-6",
+"type": "Bt2(502)Fam",
+"position": 16,
+"train": 733,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525022224",
+"evn": "94 85 2 502 222-4",
+"type": "Bt2(502)",
+"position": 1,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948525022224",
+"evn": "94 85 2 502 222-4",
+"type": "Bt2(502)",
+"position": 1,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948535022222",
+"evn": "94 85 3 502 222-2",
+"type": "B3(502)",
+"position": 2,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948535022222",
+"evn": "94 85 3 502 222-2",
+"type": "B3(502)",
+"position": 2,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948545022220",
+"evn": "94 85 4 502 222-0",
+"type": "B4(502)",
+"position": 3,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948545022220",
+"evn": "94 85 4 502 222-0",
+"type": "B4(502)",
+"position": 3,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948555022227",
+"evn": "94 85 5 502 222-7",
+"type": "B5(502)",
+"position": 4,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948555022227",
+"evn": "94 85 5 502 222-7",
+"type": "B5(502)",
+"position": 4,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948565022225",
+"evn": "94 85 6 502 222-5",
+"type": "B6(502)",
+"position": 5,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948565022225",
+"evn": "94 85 6 502 222-5",
+"type": "B6(502)",
+"position": 5,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948575022223",
+"evn": "94 85 7 502 222-3",
+"type": "A7(502)",
+"position": 6,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948575022223",
+"evn": "94 85 7 502 222-3",
+"type": "A7(502)",
+"position": 6,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948585022221",
+"evn": "94 85 8 502 222-1",
+"type": "A8(502)",
+"position": 7,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948585022221",
+"evn": "94 85 8 502 222-1",
+"type": "A8(502)",
+"position": 7,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948515022226",
+"evn": "94 85 1 502 222-6",
+"type": "At1(502)",
+"position": 8,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948515022226",
+"evn": "94 85 1 502 222-6",
+"type": "At1(502)",
+"position": 8,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948525020103",
+"evn": "94 85 2 502 010-3",
+"type": "Bt2(502)Fam",
+"position": 9,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948525020103",
+"evn": "94 85 2 502 010-3",
+"type": "Bt2(502)Fam",
+"position": 9,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948535020101",
+"evn": "94 85 3 502 010-1",
+"type": "B3(502)",
+"position": 10,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948535020101",
+"evn": "94 85 3 502 010-1",
+"type": "B3(502)",
+"position": 10,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948545020109",
+"evn": "94 85 4 502 010-9",
+"type": "B4(502)",
+"position": 11,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948545020109",
+"evn": "94 85 4 502 010-9",
+"type": "B4(502)",
+"position": 11,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948555020106",
+"evn": "94 85 5 502 010-6",
+"type": "B5(502)",
+"position": 12,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948555020106",
+"evn": "94 85 5 502 010-6",
+"type": "B5(502)",
+"position": 12,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948565020104",
+"evn": "94 85 6 502 010-4",
+"type": "WRB6(502)",
+"position": 13,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948565020104",
+"evn": "94 85 6 502 010-4",
+"type": "WRB6(502)",
+"position": 13,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948575020102",
+"evn": "94 85 7 502 010-2",
+"type": "A7(502)",
+"position": 14,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948575020102",
+"evn": "94 85 7 502 010-2",
+"type": "A7(502)",
+"position": 14,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948585020100",
+"evn": "94 85 8 502 010-0",
+"type": "A8(502)",
+"position": 15,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948585020100",
+"evn": "94 85 8 502 010-0",
+"type": "A8(502)",
+"position": 15,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948515020105",
+"evn": "94 85 1 502 010-5",
+"type": "ADt1(502)",
+"position": 16,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948515020105",
+"evn": "94 85 1 502 010-5",
+"type": "ADt1(502)",
+"position": 16,
+"train": 734,
+"line": "IC1",
+"destination": "Lausanne"
+},
+{
+"evnDigits": "948515020121",
+"evn": "94 85 1 502 012-1",
+"type": "ADt1(502)",
+"position": 1,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020121",
+"evn": "94 85 1 502 012-1",
+"type": "ADt1(502)",
+"position": 1,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020121",
+"evn": "94 85 1 502 012-1",
+"type": "ADt1(502)",
+"position": 1,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020126",
+"evn": "94 85 8 502 012-6",
+"type": "A8(502)",
+"position": 2,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020126",
+"evn": "94 85 8 502 012-6",
+"type": "A8(502)",
+"position": 2,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020126",
+"evn": "94 85 8 502 012-6",
+"type": "A8(502)",
+"position": 2,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020128",
+"evn": "94 85 7 502 012-8",
+"type": "A7(502)",
+"position": 3,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020128",
+"evn": "94 85 7 502 012-8",
+"type": "A7(502)",
+"position": 3,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020128",
+"evn": "94 85 7 502 012-8",
+"type": "A7(502)",
+"position": 3,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020120",
+"evn": "94 85 6 502 012-0",
+"type": "WRB6(502)",
+"position": 4,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020120",
+"evn": "94 85 6 502 012-0",
+"type": "WRB6(502)",
+"position": 4,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020120",
+"evn": "94 85 6 502 012-0",
+"type": "WRB6(502)",
+"position": 4,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020122",
+"evn": "94 85 5 502 012-2",
+"type": "B5(502)",
+"position": 5,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020122",
+"evn": "94 85 5 502 012-2",
+"type": "B5(502)",
+"position": 5,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020122",
+"evn": "94 85 5 502 012-2",
+"type": "B5(502)",
+"position": 5,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020125",
+"evn": "94 85 4 502 012-5",
+"type": "B4(502)",
+"position": 6,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020125",
+"evn": "94 85 4 502 012-5",
+"type": "B4(502)",
+"position": 6,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020125",
+"evn": "94 85 4 502 012-5",
+"type": "B4(502)",
+"position": 6,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020127",
+"evn": "94 85 3 502 012-7",
+"type": "B3(502)",
+"position": 7,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020127",
+"evn": "94 85 3 502 012-7",
+"type": "B3(502)",
+"position": 7,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020127",
+"evn": "94 85 3 502 012-7",
+"type": "B3(502)",
+"position": 7,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020129",
+"evn": "94 85 2 502 012-9",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020129",
+"evn": "94 85 2 502 012-9",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020129",
+"evn": "94 85 2 502 012-9",
+"type": "Bt2(502)Fam",
+"position": 8,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020147",
+"evn": "94 85 1 502 014-7",
+"type": "ADt1(502)",
+"position": 9,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020147",
+"evn": "94 85 1 502 014-7",
+"type": "ADt1(502)",
+"position": 9,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948515020147",
+"evn": "94 85 1 502 014-7",
+"type": "ADt1(502)",
+"position": 9,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020142",
+"evn": "94 85 8 502 014-2",
+"type": "A8(502)",
+"position": 10,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020142",
+"evn": "94 85 8 502 014-2",
+"type": "A8(502)",
+"position": 10,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948585020142",
+"evn": "94 85 8 502 014-2",
+"type": "A8(502)",
+"position": 10,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020144",
+"evn": "94 85 7 502 014-4",
+"type": "A7(502)",
+"position": 11,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020144",
+"evn": "94 85 7 502 014-4",
+"type": "A7(502)",
+"position": 11,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948575020144",
+"evn": "94 85 7 502 014-4",
+"type": "A7(502)",
+"position": 11,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020146",
+"evn": "94 85 6 502 014-6",
+"type": "WRB6(502)",
+"position": 12,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020146",
+"evn": "94 85 6 502 014-6",
+"type": "WRB6(502)",
+"position": 12,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948565020146",
+"evn": "94 85 6 502 014-6",
+"type": "WRB6(502)",
+"position": 12,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020148",
+"evn": "94 85 5 502 014-8",
+"type": "B5(502)",
+"position": 13,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020148",
+"evn": "94 85 5 502 014-8",
+"type": "B5(502)",
+"position": 13,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948555020148",
+"evn": "94 85 5 502 014-8",
+"type": "B5(502)",
+"position": 13,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020141",
+"evn": "94 85 4 502 014-1",
+"type": "B4(502)",
+"position": 14,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020141",
+"evn": "94 85 4 502 014-1",
+"type": "B4(502)",
+"position": 14,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948545020141",
+"evn": "94 85 4 502 014-1",
+"type": "B4(502)",
+"position": 14,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020143",
+"evn": "94 85 3 502 014-3",
+"type": "B3(502)",
+"position": 15,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020143",
+"evn": "94 85 3 502 014-3",
+"type": "B3(502)",
+"position": 15,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948535020143",
+"evn": "94 85 3 502 014-3",
+"type": "B3(502)",
+"position": 15,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020145",
+"evn": "94 85 2 502 014-5",
+"type": "Bt2(502)Fam",
+"position": 16,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020145",
+"evn": "94 85 2 502 014-5",
+"type": "Bt2(502)Fam",
+"position": 16,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525020145",
+"evn": "94 85 2 502 014-5",
+"type": "Bt2(502)Fam",
+"position": 16,
+"train": 735,
+"line": "IC1",
+"destination": "St. Gallen"
+},
+{
+"evnDigits": "948525022265",
+"evn": "94 85 2 502 226-5",
+"type": "Bt2(502)",
+"position": 1,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948525022265",
+"evn": "94 85 2 502 226-5",
+"type": "Bt2(502)",
+"position": 1,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948535022263",
+"evn": "94 85 3 502 226-3",
+"type": "B3(502)",
+"position": 2,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948535022263",
+"evn": "94 85 3 502 226-3",
+"type": "B3(502)",
+"position": 2,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948545022261",
+"evn": "94 85 4 502 226-1",
+"type": "B4(502)",
+"position": 3,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948545022261",
+"evn": "94 85 4 502 226-1",
+"type": "B4(502)",
+"position": 3,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948555022268",
+"evn": "94 85 5 502 226-8",
+"type": "B5(502)",
+"position": 4,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948555022268",
+"evn": "94 85 5 502 226-8",
+"type": "B5(502)",
+"position": 4,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948565022266",
+"evn": "94 85 6 502 226-6",
+"type": "B6(502)",
+"position": 5,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948565022266",
+"evn": "94 85 6 502 226-6",
+"type": "B6(502)",
+"position": 5,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948575022264",
+"evn": "94 85 7 502 226-4",
+"type": "A7(502)",
+"position": 6,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948575022264",
+"evn": "94 85 7 502 226-4",
+"type": "A7(502)",
+"position": 6,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948585022262",
+"evn": "94 85 8 502 226-2",
+"type": "A8(502)",
+"position": 7,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948585022262",
+"evn": "94 85 8 502 226-2",
+"type": "A8(502)",
+"position": 7,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948515022267",
+"evn": "94 85 1 502 226-7",
+"type": "At1(502)",
+"position": 8,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948515022267",
+"evn": "94 85 1 502 226-7",
+"type": "At1(502)",
+"position": 8,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948525020194",
+"evn": "94 85 2 502 019-4",
+"type": "Bt2(502)Fam",
+"position": 9,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948525020194",
+"evn": "94 85 2 502 019-4",
+"type": "Bt2(502)Fam",
+"position": 9,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948535020192",
+"evn": "94 85 3 502 019-2",
+"type": "B3(502)",
+"position": 10,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948535020192",
+"evn": "94 85 3 502 019-2",
+"type": "B3(502)",
+"position": 10,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948545020190",
+"evn": "94 85 4 502 019-0",
+"type": "B4(502)",
+"position": 11,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948545020190",
+"evn": "94 85 4 502 019-0",
+"type": "B4(502)",
+"position": 11,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948555020197",
+"evn": "94 85 5 502 019-7",
+"type": "B5(502)",
+"position": 12,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948555020197",
+"evn": "94 85 5 502 019-7",
+"type": "B5(502)",
+"position": 12,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948565020195",
+"evn": "94 85 6 502 019-5",
+"type": "WRB6(502)",
+"position": 13,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948565020195",
+"evn": "94 85 6 502 019-5",
+"type": "WRB6(502)",
+"position": 13,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948575020193",
+"evn": "94 85 7 502 019-3",
+"type": "A7(502)",
+"position": 14,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948575020193",
+"evn": "94 85 7 502 019-3",
+"type": "A7(502)",
+"position": 14,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948585020191",
+"evn": "94 85 8 502 019-1",
+"type": "A8(502)",
+"position": 15,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948585020191",
+"evn": "94 85 8 502 019-1",
+"type": "A8(502)",
+"position": 15,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948515020196",
+"evn": "94 85 1 502 019-6",
+"type": "ADt1(502)",
+"position": 16,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948515020196",
+"evn": "94 85 1 502 019-6",
+"type": "ADt1(502)",
+"position": 16,
+"train": 736,
+"line": "IC1",
+"destination": "Fribourg/Freiburg"
+},
+{
+"evnDigits": "948525020046",
+"evn": "94 85 2 502 004-6",
+"type": "Bt2(502)Fam",
+"position": 1,
+"train": 738,
+"line": "IC1",
+"destination": "Bern"
+},
+{
+"evnDigits": "948535020044",
+"evn": "94 85 3 502 004-4",
+"type": "B3(502)",
+"position": 2,
+"train": 738,
+"line": "IC1",
+"destination": "Bern"
+},
+{
+"evnDigits": "948545020042",
+"evn": "94 85 4 502 004-2",
+"type": "B4(502)",
+"position": 3,
+"train": 738,
+"line": "IC1",
+"destination": "Bern"
+},
+{
+"evnDigits": "948555020049",
+"evn": "94 85 5 502 004-9",
+"type": "B5(502)",
+"position": 4,
+"train": 738,
+"line": "IC1",
+"destination": "Bern"
+},
+{
+"evnDigits": "948565020047",
+"evn": "94 85 6 502 004-7",
+"type": "WRB6(502)",
+"position": 5,
+"train": 738,
+"line": "IC1",
+"destination": "Bern"
+},
+{
+"evnDigits": "948575020045",
+"evn": "94 85 7 502 004-5",
+"type": "A7(502)",
+"position": 6,
+"train": 738,
+"line": "IC1",
+"destination": "Bern"
+},
+{
+"evnDigits": "948585020043",
+"evn": "94 85 8 502 004-3",
+"type": "A8(502)",
+"position": 7,
+"train": 738,
+"line": "IC1",
+"destination": "Bern"
+},
+{
+"evnDigits": "948515020048",
+"evn": "94 85 1 502 004-8",
+"type": "ADt1(502)",
+"position": 8,
+"train": 738,
+"line": "IC1",
+"destination": "Bern"
+},
+{
+"evnDigits": "948525022158",
+"evn": "94 85 2 502 215-8",
+"type": "Bt2(502)",
+"position": 9,
+"train": 738,
+"line": "IC1",
+"destination": "Bern"
+},
+{
+"evnDigits": "948535022156",
+"evn": "94 85 3 502 215-6",
+"type": "B3(502)",
+"position": 10,
+"train": 738,
+"line": "IC1",
+"destination": "Bern"
+},
+{
+"evnDigits": "948545022154",
+"evn": "94 85 4 502 215-4",
+"type": "B4(502)",
+"position": 11,
+"train": 738,
+"line": "IC1",
+"destination": "Bern"
+},
+{
+"evnDigits": "948555022151",
+"evn": "94 85 5 502 215-1",
+"type": "B5(502)",
+"position": 12,
+"train": 738,
+"line": "IC1",
+"destination": "Bern"
+},
+{
+"evnDigits": "948565022159",
+"evn": "94 85 6 502 215-9",
+"type": "B6(502)",
+"position": 13,
+"train": 738,
+"line": "IC1",
+"destination": "Bern"
+},
+{
+"evnDigits": "948575022157",
+"evn": "94 85 7 502 215-7",
+"type": "A7(502)",
+"position": 14,
+"train": 738,
+"line": "IC1",
+"destination": "Bern"
+},
+{
+"evnDigits": "948585022155",
+"evn": "94 85 8 502 215-5",
+"type": "A8(502)",
+"position": 15,
+"train": 738,
+"line": "IC1",
+"destination": "Bern"
+},
+{
+"evnDigits": "948515022150",
+"evn": "94 85 1 502 215-0",
+"type": "At1(502)",
+"position": 16,
+"train": 738,
+"line": "IC1",
+"destination": "Bern"
+},
+{
+"evnDigits": "948515120152",
+"evn": "94 85 1 512 015-2",
+"type": "Bt1(512)",
+"position": 1,
+"train": 2055,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948565120151",
+"evn": "94 85 6 512 015-1",
+"type": "B6(512)",
+"position": 2,
+"train": 2055,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948555120153",
+"evn": "94 85 5 512 015-3",
+"type": "A5(512)",
+"position": 3,
+"train": 2055,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948545120156",
+"evn": "94 85 4 512 015-6",
+"type": "AB4(512)",
+"position": 4,
+"train": 2055,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948535120158",
+"evn": "94 85 3 512 015-8",
+"type": "B3(512)",
+"position": 5,
+"train": 2055,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948525120150",
+"evn": "94 85 2 512 015-0",
+"type": "Bt2(512)",
+"position": 6,
+"train": 2055,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948525120507",
+"evn": "94 85 2 512 050-7",
+"type": "Bt2(512)",
+"position": 1,
+"train": 2057,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948535120505",
+"evn": "94 85 3 512 050-5",
+"type": "B3(512)",
+"position": 2,
+"train": 2057,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948545120503",
+"evn": "94 85 4 512 050-3",
+"type": "AB4(512)",
+"position": 3,
+"train": 2057,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948555120500",
+"evn": "94 85 5 512 050-0",
+"type": "A5(512)",
+"position": 4,
+"train": 2057,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948565120508",
+"evn": "94 85 6 512 050-8",
+"type": "B6(512)",
+"position": 5,
+"train": 2057,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948515120509",
+"evn": "94 85 1 512 050-9",
+"type": "Bt1(512)",
+"position": 6,
+"train": 2057,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948525120473",
+"evn": "94 85 2 512 047-3",
+"type": "Bt2(512)",
+"position": 1,
+"train": 2058,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948535120471",
+"evn": "94 85 3 512 047-1",
+"type": "B3(512)",
+"position": 2,
+"train": 2058,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948545120479",
+"evn": "94 85 4 512 047-9",
+"type": "AB4(512)",
+"position": 3,
+"train": 2058,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948555120476",
+"evn": "94 85 5 512 047-6",
+"type": "A5(512)",
+"position": 4,
+"train": 2058,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948565120474",
+"evn": "94 85 6 512 047-4",
+"type": "B6(512)",
+"position": 5,
+"train": 2058,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948515120475",
+"evn": "94 85 1 512 047-5",
+"type": "Bt1(512)",
+"position": 6,
+"train": 2058,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948525120325",
+"evn": "94 85 2 512 032-5",
+"type": "Bt2(512)",
+"position": 7,
+"train": 2058,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948535120323",
+"evn": "94 85 3 512 032-3",
+"type": "B3(512)",
+"position": 8,
+"train": 2058,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948545120321",
+"evn": "94 85 4 512 032-1",
+"type": "AB4(512)",
+"position": 9,
+"train": 2058,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948555120328",
+"evn": "94 85 5 512 032-8",
+"type": "A5(512)",
+"position": 10,
+"train": 2058,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948565120326",
+"evn": "94 85 6 512 032-6",
+"type": "B6(512)",
+"position": 11,
+"train": 2058,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948515120327",
+"evn": "94 85 1 512 032-7",
+"type": "Bt1(512)",
+"position": 12,
+"train": 2058,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948525120515",
+"evn": "94 85 2 512 051-5",
+"type": "Bt2(512)",
+"position": 1,
+"train": 2059,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948535120513",
+"evn": "94 85 3 512 051-3",
+"type": "B3(512)",
+"position": 2,
+"train": 2059,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948545120511",
+"evn": "94 85 4 512 051-1",
+"type": "AB4(512)",
+"position": 3,
+"train": 2059,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948555120518",
+"evn": "94 85 5 512 051-8",
+"type": "A5(512)",
+"position": 4,
+"train": 2059,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948565120516",
+"evn": "94 85 6 512 051-6",
+"type": "B6(512)",
+"position": 5,
+"train": 2059,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948515120517",
+"evn": "94 85 1 512 051-7",
+"type": "Bt1(512)",
+"position": 6,
+"train": 2059,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948525120374",
+"evn": "94 85 2 512 037-4",
+"type": "Bt2(512)",
+"position": 7,
+"train": 2059,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948535120372",
+"evn": "94 85 3 512 037-2",
+"type": "B3(512)",
+"position": 8,
+"train": 2059,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948545120370",
+"evn": "94 85 4 512 037-0",
+"type": "AB4(512)",
+"position": 9,
+"train": 2059,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948555120377",
+"evn": "94 85 5 512 037-7",
+"type": "A5(512)",
+"position": 10,
+"train": 2059,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948565120375",
+"evn": "94 85 6 512 037-5",
+"type": "B6(512)",
+"position": 11,
+"train": 2059,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948515120376",
+"evn": "94 85 1 512 037-6",
+"type": "Bt1(512)",
+"position": 12,
+"train": 2059,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948525120150",
+"evn": "94 85 2 512 015-0",
+"type": "Bt2(512)",
+"position": 1,
+"train": 2060,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948535120158",
+"evn": "94 85 3 512 015-8",
+"type": "B3(512)",
+"position": 2,
+"train": 2060,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948545120156",
+"evn": "94 85 4 512 015-6",
+"type": "AB4(512)",
+"position": 3,
+"train": 2060,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948555120153",
+"evn": "94 85 5 512 015-3",
+"type": "A5(512)",
+"position": 4,
+"train": 2060,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948565120151",
+"evn": "94 85 6 512 015-1",
+"type": "B6(512)",
+"position": 5,
+"train": 2060,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948515120152",
+"evn": "94 85 1 512 015-2",
+"type": "Bt1(512)",
+"position": 6,
+"train": 2060,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948515120327",
+"evn": "94 85 1 512 032-7",
+"type": "Bt1(512)",
+"position": 1,
+"train": 2061,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948565120326",
+"evn": "94 85 6 512 032-6",
+"type": "B6(512)",
+"position": 2,
+"train": 2061,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948555120328",
+"evn": "94 85 5 512 032-8",
+"type": "A5(512)",
+"position": 3,
+"train": 2061,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948545120321",
+"evn": "94 85 4 512 032-1",
+"type": "AB4(512)",
+"position": 4,
+"train": 2061,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948535120323",
+"evn": "94 85 3 512 032-3",
+"type": "B3(512)",
+"position": 5,
+"train": 2061,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948525120325",
+"evn": "94 85 2 512 032-5",
+"type": "Bt2(512)",
+"position": 6,
+"train": 2061,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948515120475",
+"evn": "94 85 1 512 047-5",
+"type": "Bt1(512)",
+"position": 7,
+"train": 2061,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948565120474",
+"evn": "94 85 6 512 047-4",
+"type": "B6(512)",
+"position": 8,
+"train": 2061,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948555120476",
+"evn": "94 85 5 512 047-6",
+"type": "A5(512)",
+"position": 9,
+"train": 2061,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948545120479",
+"evn": "94 85 4 512 047-9",
+"type": "AB4(512)",
+"position": 10,
+"train": 2061,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948535120471",
+"evn": "94 85 3 512 047-1",
+"type": "B3(512)",
+"position": 11,
+"train": 2061,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948525120473",
+"evn": "94 85 2 512 047-3",
+"type": "Bt2(512)",
+"position": 12,
+"train": 2061,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948515120509",
+"evn": "94 85 1 512 050-9",
+"type": "Bt1(512)",
+"position": 1,
+"train": 2062,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948565120508",
+"evn": "94 85 6 512 050-8",
+"type": "B6(512)",
+"position": 2,
+"train": 2062,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948555120500",
+"evn": "94 85 5 512 050-0",
+"type": "A5(512)",
+"position": 3,
+"train": 2062,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948545120503",
+"evn": "94 85 4 512 050-3",
+"type": "AB4(512)",
+"position": 4,
+"train": 2062,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948535120505",
+"evn": "94 85 3 512 050-5",
+"type": "B3(512)",
+"position": 5,
+"train": 2062,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948525120507",
+"evn": "94 85 2 512 050-7",
+"type": "Bt2(512)",
+"position": 6,
+"train": 2062,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948515120152",
+"evn": "94 85 1 512 015-2",
+"type": "Bt1(512)",
+"position": 1,
+"train": 2063,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948565120151",
+"evn": "94 85 6 512 015-1",
+"type": "B6(512)",
+"position": 2,
+"train": 2063,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948555120153",
+"evn": "94 85 5 512 015-3",
+"type": "A5(512)",
+"position": 3,
+"train": 2063,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948545120156",
+"evn": "94 85 4 512 015-6",
+"type": "AB4(512)",
+"position": 4,
+"train": 2063,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948535120158",
+"evn": "94 85 3 512 015-8",
+"type": "B3(512)",
+"position": 5,
+"train": 2063,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948525120150",
+"evn": "94 85 2 512 015-0",
+"type": "Bt2(512)",
+"position": 6,
+"train": 2063,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948515120376",
+"evn": "94 85 1 512 037-6",
+"type": "Bt1(512)",
+"position": 1,
+"train": 2064,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948565120375",
+"evn": "94 85 6 512 037-5",
+"type": "B6(512)",
+"position": 2,
+"train": 2064,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948555120377",
+"evn": "94 85 5 512 037-7",
+"type": "A5(512)",
+"position": 3,
+"train": 2064,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948545120370",
+"evn": "94 85 4 512 037-0",
+"type": "AB4(512)",
+"position": 4,
+"train": 2064,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948535120372",
+"evn": "94 85 3 512 037-2",
+"type": "B3(512)",
+"position": 5,
+"train": 2064,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948525120374",
+"evn": "94 85 2 512 037-4",
+"type": "Bt2(512)",
+"position": 6,
+"train": 2064,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948515120517",
+"evn": "94 85 1 512 051-7",
+"type": "Bt1(512)",
+"position": 7,
+"train": 2064,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948565120516",
+"evn": "94 85 6 512 051-6",
+"type": "B6(512)",
+"position": 8,
+"train": 2064,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948555120518",
+"evn": "94 85 5 512 051-8",
+"type": "A5(512)",
+"position": 9,
+"train": 2064,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948545120511",
+"evn": "94 85 4 512 051-1",
+"type": "AB4(512)",
+"position": 10,
+"train": 2064,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948535120513",
+"evn": "94 85 3 512 051-3",
+"type": "B3(512)",
+"position": 11,
+"train": 2064,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948525120515",
+"evn": "94 85 2 512 051-5",
+"type": "Bt2(512)",
+"position": 12,
+"train": 2064,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948525120507",
+"evn": "94 85 2 512 050-7",
+"type": "Bt2(512)",
+"position": 1,
+"train": 2065,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948535120505",
+"evn": "94 85 3 512 050-5",
+"type": "B3(512)",
+"position": 2,
+"train": 2065,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948545120503",
+"evn": "94 85 4 512 050-3",
+"type": "AB4(512)",
+"position": 3,
+"train": 2065,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948555120500",
+"evn": "94 85 5 512 050-0",
+"type": "A5(512)",
+"position": 4,
+"train": 2065,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948565120508",
+"evn": "94 85 6 512 050-8",
+"type": "B6(512)",
+"position": 5,
+"train": 2065,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948515120509",
+"evn": "94 85 1 512 050-9",
+"type": "Bt1(512)",
+"position": 6,
+"train": 2065,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948525120473",
+"evn": "94 85 2 512 047-3",
+"type": "Bt2(512)",
+"position": 1,
+"train": 2066,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948535120471",
+"evn": "94 85 3 512 047-1",
+"type": "B3(512)",
+"position": 2,
+"train": 2066,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948545120479",
+"evn": "94 85 4 512 047-9",
+"type": "AB4(512)",
+"position": 3,
+"train": 2066,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948555120476",
+"evn": "94 85 5 512 047-6",
+"type": "A5(512)",
+"position": 4,
+"train": 2066,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948565120474",
+"evn": "94 85 6 512 047-4",
+"type": "B6(512)",
+"position": 5,
+"train": 2066,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948515120475",
+"evn": "94 85 1 512 047-5",
+"type": "Bt1(512)",
+"position": 6,
+"train": 2066,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948525120325",
+"evn": "94 85 2 512 032-5",
+"type": "Bt2(512)",
+"position": 7,
+"train": 2066,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948535120323",
+"evn": "94 85 3 512 032-3",
+"type": "B3(512)",
+"position": 8,
+"train": 2066,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948545120321",
+"evn": "94 85 4 512 032-1",
+"type": "AB4(512)",
+"position": 9,
+"train": 2066,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948555120328",
+"evn": "94 85 5 512 032-8",
+"type": "A5(512)",
+"position": 10,
+"train": 2066,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948565120326",
+"evn": "94 85 6 512 032-6",
+"type": "B6(512)",
+"position": 11,
+"train": 2066,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948515120327",
+"evn": "94 85 1 512 032-7",
+"type": "Bt1(512)",
+"position": 12,
+"train": 2066,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948525120515",
+"evn": "94 85 2 512 051-5",
+"type": "Bt2(512)",
+"position": 1,
+"train": 2067,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948535120513",
+"evn": "94 85 3 512 051-3",
+"type": "B3(512)",
+"position": 2,
+"train": 2067,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948545120511",
+"evn": "94 85 4 512 051-1",
+"type": "AB4(512)",
+"position": 3,
+"train": 2067,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948555120518",
+"evn": "94 85 5 512 051-8",
+"type": "A5(512)",
+"position": 4,
+"train": 2067,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948565120516",
+"evn": "94 85 6 512 051-6",
+"type": "B6(512)",
+"position": 5,
+"train": 2067,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948515120517",
+"evn": "94 85 1 512 051-7",
+"type": "Bt1(512)",
+"position": 6,
+"train": 2067,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948525120150",
+"evn": "94 85 2 512 015-0",
+"type": "Bt2(512)",
+"position": 1,
+"train": 2068,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948535120158",
+"evn": "94 85 3 512 015-8",
+"type": "B3(512)",
+"position": 2,
+"train": 2068,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948545120156",
+"evn": "94 85 4 512 015-6",
+"type": "AB4(512)",
+"position": 3,
+"train": 2068,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948555120153",
+"evn": "94 85 5 512 015-3",
+"type": "A5(512)",
+"position": 4,
+"train": 2068,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948565120151",
+"evn": "94 85 6 512 015-1",
+"type": "B6(512)",
+"position": 5,
+"train": 2068,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948515120152",
+"evn": "94 85 1 512 015-2",
+"type": "Bt1(512)",
+"position": 6,
+"train": 2068,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948515120327",
+"evn": "94 85 1 512 032-7",
+"type": "Bt1(512)",
+"position": 1,
+"train": 2069,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948565120326",
+"evn": "94 85 6 512 032-6",
+"type": "B6(512)",
+"position": 2,
+"train": 2069,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948555120328",
+"evn": "94 85 5 512 032-8",
+"type": "A5(512)",
+"position": 3,
+"train": 2069,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948545120321",
+"evn": "94 85 4 512 032-1",
+"type": "AB4(512)",
+"position": 4,
+"train": 2069,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948535120323",
+"evn": "94 85 3 512 032-3",
+"type": "B3(512)",
+"position": 5,
+"train": 2069,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948525120325",
+"evn": "94 85 2 512 032-5",
+"type": "Bt2(512)",
+"position": 6,
+"train": 2069,
+"line": "IR36",
+"destination": "Zürich Flughafen"
+},
+{
+"evnDigits": "948515120509",
+"evn": "94 85 1 512 050-9",
+"type": "Bt1(512)",
+"position": 1,
+"train": 2070,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948565120508",
+"evn": "94 85 6 512 050-8",
+"type": "B6(512)",
+"position": 2,
+"train": 2070,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948555120500",
+"evn": "94 85 5 512 050-0",
+"type": "A5(512)",
+"position": 3,
+"train": 2070,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948545120503",
+"evn": "94 85 4 512 050-3",
+"type": "AB4(512)",
+"position": 4,
+"train": 2070,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948535120505",
+"evn": "94 85 3 512 050-5",
+"type": "B3(512)",
+"position": 5,
+"train": 2070,
+"line": "IR36",
+"destination": "Basel SBB"
+},
+{
+"evnDigits": "948525120507",
+"evn": "94 85 2 512 050-7",
+"type": "Bt2(512)",
+"position": 6,
+"train": 2070,
+"line": "IR36",
+"destination": "Basel SBB"
+}
+]
+}
