@@ -1,0 +1,919 @@
+train_number,line,destination
+701,IC1,St. Gallen
+703,IC1,St. Gallen
+705,IC1,St. Gallen
+706,IC1,Genève-Aéroport
+707,IC1,St. Gallen
+708,IC1,Genève-Aéroport
+709,IC1,St. Gallen
+710,IC1,Genève-Aéroport
+711,IC1,St. Gallen
+712,IC1,Genève-Aéroport
+713,IC1,St. Gallen
+714,IC1,Genève-Aéroport
+715,IC1,St. Gallen
+716,IC1,Genève-Aéroport
+717,IC1,St. Gallen
+718,IC1,Genève-Aéroport
+719,IC1,St. Gallen
+720,IC1,Genève-Aéroport
+721,IC1,St. Gallen
+722,IC1,Genève-Aéroport
+723,IC1,St. Gallen
+724,IC1,Genève-Aéroport
+725,IC1,St. Gallen
+726,IC1,Genève-Aéroport
+727,IC1,St. Gallen
+728,IC1,Genève-Aéroport
+729,IC1,St. Gallen
+730,IC1,Genève-Aéroport
+731,IC1,St. Gallen
+732,IC1,Lausanne
+733,IC1,St. Gallen
+734,IC1,Lausanne
+735,IC1,St. Gallen
+736,IC1,Fribourg/Freiburg
+738,IC1,Bern
+2055,IR36,Zürich Flughafen
+2057,IR36,Zürich Flughafen
+2058,IR36,Basel SBB
+2059,IR36,Zürich Flughafen
+2060,IR36,Basel SBB
+2061,IR36,Zürich Flughafen
+2062,IR36,Basel SBB
+2063,IR36,Zürich Flughafen
+2064,IR36,Basel SBB
+2065,IR36,Zürich Flughafen
+2066,IR36,Basel SBB
+2067,IR36,Zürich Flughafen
+2068,IR36,Basel SBB
+2069,IR36,Zürich Flughafen
+2070,IR36,Basel SBB
+2071,IR36,Zürich Flughafen
+2072,IR36,Basel SBB
+2073,IR36,Zürich Flughafen
+2074,IR36,Basel SBB
+2075,IR36,Zürich Flughafen
+2076,IR36,Basel SBB
+2077,IR36,Zürich Flughafen
+2078,IR36,Basel SBB
+2079,IR36,Zürich Flughafen
+2080,IR36,Basel SBB
+2081,IR36,Zürich Flughafen
+2082,IR36,Basel SBB
+2083,IR36,Zürich Flughafen
+2084,IR36,Basel SBB
+2085,IR36,Zürich Flughafen
+2086,IR36,Basel SBB
+2088,IR36,Basel SBB
+2155,IR002155,Zürich Flughafen
+3252,IR13,Luzern
+3254,IR13,Zürich HB
+3255,IR13,Sargans
+3256,IR13,St. Gallen
+3257,IR13,Sargans
+3258,IR13,St. Gallen
+3259,IR13,Sargans
+3260,IR13,St. Gallen
+3261,IR13,Sargans
+3262,IR13,St. Gallen
+3263,IR13,Sargans
+3264,IR13,St. Gallen
+3266,IR13,St. Gallen
+3267,IR13,Sargans
+3268,IR13,St. Gallen
+3269,IR13,Sargans
+3270,IR13,St. Gallen
+3271,IR13,Sargans
+3272,IR13,St. Gallen
+3273,IR13,Sargans
+3274,IR13,St. Gallen
+3275,IR13,Sargans
+3276,IR13,St. Gallen
+3277,IR13,Sargans
+3278,IR13,St. Gallen
+3279,IR13,Sargans
+3280,IR13,St. Gallen
+3281,IR13,Sargans
+3282,IR13,St. Gallen
+3283,IR13,St. Gallen
+3284,IR13,St. Gallen
+3285,IR13,St. Gallen
+3286,IR13,St. Gallen
+3288,IR13,St. Gallen
+3289,IR13,St. Gallen
+3290,IR13,Zürich HB
+3293,IR13,St. Gallen
+4908,RE48,Schaffhausen
+4909,RE48,Zürich HB
+4910,RE48,Schaffhausen
+4911,RE48,Zürich HB
+4912,RE48,Schaffhausen
+4913,RE48,Zürich HB
+4914,RE48,Schaffhausen
+4915,RE48,Zürich HB
+4916,RE48,Schaffhausen
+4917,RE48,Zürich HB
+4918,RE48,Schaffhausen
+4919,RE48,Zürich HB
+4920,RE48,Schaffhausen
+4921,RE48,Zürich HB
+4922,RE48,Schaffhausen
+4923,RE48,Zürich HB
+4924,RE48,Schaffhausen
+4925,RE48,Zürich HB
+4926,RE48,Schaffhausen
+4927,RE48,Zürich HB
+4928,RE48,Schaffhausen
+4929,RE48,Zürich HB
+4930,RE48,Schaffhausen
+4931,RE48,Zürich HB
+4932,RE48,Schaffhausen
+4933,RE48,Zürich HB
+4934,RE48,Schaffhausen
+4935,RE48,Zürich HB
+4936,RE48,Schaffhausen
+4937,RE48,Zürich HB
+4938,RE48,Schaffhausen
+4939,RE48,Zürich HB
+4940,RE48,Schaffhausen
+4942,RE48,Schaffhausen
+4944,RE48,Schaffhausen
+18011,S018011,Zürich Flughafen
+18017,S018017,Winterthur
+18093,S24,Zürich HB
+18220,S2,Zürich Flughafen
+18221,S2,Ziegelbrücke
+18222,S2,Zürich Flughafen
+18223,S2,Ziegelbrücke
+18224,S2,Zürich Flughafen
+18225,S2,Ziegelbrücke
+18226,S2,Zürich Flughafen
+18227,S2,Ziegelbrücke
+18228,S2,Zürich Flughafen
+18229,S2,Ziegelbrücke
+18230,S2,Zürich Flughafen
+18231,S2,Ziegelbrücke
+18232,S2,Zürich Flughafen
+18233,S2,Ziegelbrücke
+18234,S2,Zürich Flughafen
+18235,S2,Ziegelbrücke
+18236,S2,Zürich Flughafen
+18237,S2,Ziegelbrücke
+18238,S2,Zürich Flughafen
+18239,S2,Ziegelbrücke
+18240,S2,Zürich Flughafen
+18241,S2,Ziegelbrücke
+18242,S2,Zürich Flughafen
+18243,S2,Ziegelbrücke
+18244,S2,Zürich Flughafen
+18245,S2,Ziegelbrücke
+18246,S2,Zürich Flughafen
+18247,S2,Ziegelbrücke
+18248,S2,Zürich Flughafen
+18249,S2,Ziegelbrücke
+18250,S2,Zürich Flughafen
+18251,S2,Ziegelbrücke
+18252,S2,Zürich Flughafen
+18253,S2,Ziegelbrücke
+18254,S2,Zürich Flughafen
+18255,S2,Ziegelbrücke
+18256,S2,Zürich Flughafen
+18257,S2,Ziegelbrücke
+18258,S2,Zürich Flughafen
+18259,S2,Ziegelbrücke
+18260,S2,Zürich Flughafen
+18261,S2,Ziegelbrücke
+18262,S2,Zürich Flughafen
+18263,S2,Ziegelbrücke
+18264,S2,Zürich Flughafen
+18265,S2,Ziegelbrücke
+18266,S2,Zürich Flughafen
+18267,S2,Ziegelbrücke
+18268,S2,Zürich Flughafen
+18269,S2,Ziegelbrücke
+18270,S2,Zürich Flughafen
+18271,S2,Ziegelbrücke
+18272,S2,Zürich Flughafen
+18273,S2,Ziegelbrücke
+18274,S2,Zürich Flughafen
+18275,S2,Ziegelbrücke
+18276,S2,Zürich Flughafen
+18277,S2,Ziegelbrücke
+18278,S2,Zürich Flughafen
+18279,S2,Ziegelbrücke
+18280,S2,Zürich Flughafen
+18281,S2,Ziegelbrücke
+18282,S2,Zürich Flughafen
+18283,S2,Ziegelbrücke
+18284,S2,Zürich Flughafen
+18285,S2,Ziegelbrücke
+18286,S2,Zürich Flughafen
+18287,S2,Ziegelbrücke
+18288,S2,Zürich Flughafen
+18289,S2,Ziegelbrücke
+18291,S2,Ziegelbrücke
+18320,S3,Bülach
+18322,S3,Bülach
+18324,S3,Bülach
+18327,S3,Wetzikon ZH
+18329,S3,Wetzikon ZH
+18331,S3,Wetzikon ZH
+18362,S3,Bülach
+18364,S3,Bülach
+18366,S3,Bülach
+18368,S3,Bülach
+18369,S3,Wetzikon ZH
+18371,S3,Wetzikon ZH
+18373,S3,Wetzikon ZH
+18375,S3,Wetzikon ZH
+18615,S6,Zürich Tiefenbrunnen
+18617,S6,Zürich HB
+18620,S6,Baden
+18621,S6,Uetikon
+18622,S6,Baden
+18623,S6,Uetikon
+18624,S6,Baden
+18625,S6,Uetikon
+18626,S6,Baden
+18627,S6,Uetikon
+18628,S6,Baden
+18629,S6,Uetikon
+18630,S6,Baden
+18631,S6,Uetikon
+18632,S6,Baden
+18633,S6,Uetikon
+18634,S6,Baden
+18635,S6,Uetikon
+18636,S6,Baden
+18637,S6,Uetikon
+18638,S6,Baden
+18639,S6,Uetikon
+18640,S6,Baden
+18641,S6,Uetikon
+18642,S6,Baden
+18643,S6,Uetikon
+18644,S6,Baden
+18645,S6,Uetikon
+18646,S6,Baden
+18647,S6,Uetikon
+18648,S6,Baden
+18649,S6,Uetikon
+18650,S6,Baden
+18651,S6,Uetikon
+18652,S6,Baden
+18653,S6,Uetikon
+18654,S6,Baden
+18655,S6,Uetikon
+18656,S6,Baden
+18657,S6,Uetikon
+18658,S6,Baden
+18659,S6,Uetikon
+18660,S6,Baden
+18661,S6,Uetikon
+18662,S6,Baden
+18663,S6,Uetikon
+18664,S6,Baden
+18665,S6,Uetikon
+18666,S6,Baden
+18667,S6,Uetikon
+18668,S6,Baden
+18669,S6,Uetikon
+18670,S6,Baden
+18671,S6,Uetikon
+18672,S6,Baden
+18673,S6,Uetikon
+18674,S6,Baden
+18675,S6,Uetikon
+18676,S6,Baden
+18677,S6,Uetikon
+18678,S6,Baden
+18679,S6,Uetikon
+18680,S6,Baden
+18681,S6,Uetikon
+18682,S6,Baden
+18683,S6,Küsnacht ZH
+18684,S6,Baden
+18685,S6,Küsnacht ZH
+18686,S6,Baden
+18687,S6,Küsnacht ZH
+18688,S6,Baden
+18689,S6,Küsnacht ZH
+18690,S6,Baden
+18691,S6,Küsnacht ZH
+18692,S6,Baden
+18693,S6,Zürich Tiefenbrunnen
+18718,S7,Winterthur
+18719,S7,Rapperswil SG
+18720,S7,Winterthur
+18721,S7,Rapperswil SG
+18722,S7,Winterthur
+18723,S7,Rapperswil SG
+18724,S7,Winterthur
+18725,S7,Rapperswil SG
+18726,S7,Winterthur
+18727,S7,Rapperswil SG
+18728,S7,Winterthur
+18729,S7,Rapperswil SG
+18730,S7,Winterthur
+18731,S7,Rapperswil SG
+18732,S7,Winterthur
+18733,S7,Rapperswil SG
+18734,S7,Winterthur
+18735,S7,Rapperswil SG
+18736,S7,Winterthur
+18737,S7,Rapperswil SG
+18738,S7,Winterthur
+18739,S7,Rapperswil SG
+18740,S7,Winterthur
+18741,S7,Rapperswil SG
+18742,S7,Winterthur
+18743,S7,Rapperswil SG
+18744,S7,Winterthur
+18745,S7,Rapperswil SG
+18746,S7,Winterthur
+18747,S7,Rapperswil SG
+18748,S7,Winterthur
+18749,S7,Rapperswil SG
+18750,S7,Winterthur
+18751,S7,Rapperswil SG
+18752,S7,Winterthur
+18753,S7,Rapperswil SG
+18754,S7,Winterthur
+18755,S7,Rapperswil SG
+18756,S7,Winterthur
+18757,S7,Rapperswil SG
+18758,S7,Winterthur
+18759,S7,Rapperswil SG
+18760,S7,Winterthur
+18761,S7,Rapperswil SG
+18762,S7,Winterthur
+18763,S7,Rapperswil SG
+18764,S7,Winterthur
+18765,S7,Rapperswil SG
+18766,S7,Winterthur
+18767,S7,Rapperswil SG
+18768,S7,Winterthur
+18769,S7,Rapperswil SG
+18770,S7,Winterthur
+18771,S7,Rapperswil SG
+18772,S7,Winterthur
+18773,S7,Rapperswil SG
+18774,S7,Winterthur
+18775,S7,Rapperswil SG
+18776,S7,Winterthur
+18777,S7,Rapperswil SG
+18778,S7,Winterthur
+18779,S7,Rapperswil SG
+18780,S7,Winterthur
+18781,S7,Rapperswil SG
+18782,S7,Winterthur
+18783,S7,Rapperswil SG
+18784,S7,Winterthur
+18785,S7,Rapperswil SG
+18786,S7,Winterthur
+18787,S7,Rapperswil SG
+18788,S7,Winterthur
+18789,S7,Rapperswil SG
+18790,S7,Winterthur
+18791,S7,Rapperswil SG
+18792,S7,Winterthur
+18793,S7,Rapperswil SG
+18795,S7,Zürich HB
+18816,S8,Winterthur
+18818,S8,Winterthur
+18819,S8,Ziegelbrücke
+18820,S8,Winterthur
+18821,S8,Pfäffikon SZ
+18822,S8,Winterthur
+18823,S8,Pfäffikon SZ
+18824,S8,Winterthur
+18825,S8,Pfäffikon SZ
+18826,S8,Winterthur
+18827,S8,Pfäffikon SZ
+18828,S8,Winterthur
+18829,S8,Pfäffikon SZ
+18830,S8,Winterthur
+18831,S8,Pfäffikon SZ
+18832,S8,Winterthur
+18833,S8,Pfäffikon SZ
+18834,S8,Winterthur
+18835,S8,Pfäffikon SZ
+18836,S8,Winterthur
+18837,S8,Pfäffikon SZ
+18838,S8,Winterthur
+18839,S8,Pfäffikon SZ
+18840,S8,Winterthur
+18841,S8,Pfäffikon SZ
+18842,S8,Winterthur
+18843,S8,Pfäffikon SZ
+18844,S8,Winterthur
+18845,S8,Pfäffikon SZ
+18846,S8,Winterthur
+18847,S8,Pfäffikon SZ
+18848,S8,Winterthur
+18849,S8,Pfäffikon SZ
+18850,S8,Winterthur
+18851,S8,Pfäffikon SZ
+18852,S8,Winterthur
+18853,S8,Pfäffikon SZ
+18854,S8,Winterthur
+18855,S8,Pfäffikon SZ
+18856,S8,Winterthur
+18857,S8,Pfäffikon SZ
+18858,S8,Winterthur
+18859,S8,Pfäffikon SZ
+18860,S8,Winterthur
+18861,S8,Pfäffikon SZ
+18862,S8,Winterthur
+18863,S8,Pfäffikon SZ
+18864,S8,Winterthur
+18865,S8,Pfäffikon SZ
+18866,S8,Winterthur
+18867,S8,Pfäffikon SZ
+18868,S8,Winterthur
+18869,S8,Pfäffikon SZ
+18870,S8,Winterthur
+18871,S8,Pfäffikon SZ
+18872,S8,Winterthur
+18873,S8,Pfäffikon SZ
+18874,S8,Winterthur
+18875,S8,Pfäffikon SZ
+18876,S8,Winterthur
+18877,S8,Pfäffikon SZ
+18878,S8,Winterthur
+18879,S8,Pfäffikon SZ
+18880,S8,Winterthur
+18881,S8,Pfäffikon SZ
+18882,S8,Winterthur
+18883,S8,Pfäffikon SZ
+18884,S8,Winterthur
+18885,S8,Pfäffikon SZ
+18886,S8,Winterthur
+18887,S8,Pfäffikon SZ
+18888,S8,Winterthur
+18889,S8,Pfäffikon SZ
+18890,S8,Winterthur
+18891,S8,Rapperswil SG
+18892,S8,Winterthur
+18893,S8,Ziegelbrücke
+18895,S8,Zürich HB
+18916,S9,Schaffhausen
+18917,S9,Uster
+18919,S9,Uster
+18920,S9,Schaffhausen
+18921,S9,Uster
+18922,S9,Schaffhausen
+18923,S9,Uster
+18924,S9,Schaffhausen
+18925,S9,Uster
+18926,S9,Schaffhausen
+18927,S9,Uster
+18928,S9,Schaffhausen
+18929,S9,Uster
+18930,S9,Rafz
+18931,S9,Uster
+18932,S9,Schaffhausen
+18933,S9,Uster
+18934,S9,Rafz
+18935,S9,Uster
+18936,S9,Schaffhausen
+18937,S9,Uster
+18938,S9,Rafz
+18939,S9,Uster
+18940,S9,Schaffhausen
+18941,S9,Uster
+18942,S9,Rafz
+18943,S9,Uster
+18944,S9,Schaffhausen
+18945,S9,Uster
+18946,S9,Rafz
+18947,S9,Uster
+18948,S9,Schaffhausen
+18949,S9,Uster
+18950,S9,Rafz
+18951,S9,Uster
+18952,S9,Schaffhausen
+18953,S9,Uster
+18954,S9,Rafz
+18955,S9,Uster
+18956,S9,Schaffhausen
+18957,S9,Uster
+18958,S9,Schaffhausen
+18959,S9,Uster
+18960,S9,Schaffhausen
+18961,S9,Uster
+18962,S9,Schaffhausen
+18963,S9,Uster
+18964,S9,Schaffhausen
+18965,S9,Uster
+18966,S9,Schaffhausen
+18967,S9,Uster
+18968,S9,Schaffhausen
+18969,S9,Uster
+18970,S9,Schaffhausen
+18971,S9,Uster
+18972,S9,Schaffhausen
+18973,S9,Uster
+18974,S9,Rafz
+18975,S9,Uster
+18976,S9,Schaffhausen
+18977,S9,Uster
+18978,S9,Rafz
+18979,S9,Uster
+18980,S9,Schaffhausen
+18981,S9,Uster
+18982,S9,Rafz
+18983,S9,Uster
+18984,S9,Schaffhausen
+18985,S9,Uster
+18986,S9,Schaffhausen
+18987,S9,Uster
+18988,S9,Schaffhausen
+18989,S9,Uster
+18990,S9,Schaffhausen
+18991,S9,Uster
+18992,S9,Schaffhausen
+18993,S9,Zürich HB
+19010,S019010,Zürich HB
+19016,S019016,Zürich Flughafen
+19416,S14,Affoltern am Albis
+19417,S14,Hinwil
+19418,S14,Affoltern am Albis
+19419,S14,Hinwil
+19420,S14,Affoltern am Albis
+19421,S14,Hinwil
+19422,S14,Affoltern am Albis
+19423,S14,Hinwil
+19424,S14,Affoltern am Albis
+19425,S14,Hinwil
+19426,S14,Affoltern am Albis
+19427,S14,Hinwil
+19428,S14,Affoltern am Albis
+19429,S14,Hinwil
+19430,S14,Affoltern am Albis
+19431,S14,Hinwil
+19432,S14,Affoltern am Albis
+19433,S14,Hinwil
+19434,S14,Affoltern am Albis
+19435,S14,Hinwil
+19436,S14,Affoltern am Albis
+19437,S14,Hinwil
+19438,S14,Affoltern am Albis
+19439,S14,Hinwil
+19440,S14,Affoltern am Albis
+19441,S14,Hinwil
+19442,S14,Affoltern am Albis
+19443,S14,Hinwil
+19444,S14,Affoltern am Albis
+19445,S14,Hinwil
+19446,S14,Affoltern am Albis
+19447,S14,Hinwil
+19448,S14,Affoltern am Albis
+19449,S14,Hinwil
+19450,S14,Affoltern am Albis
+19451,S14,Hinwil
+19452,S14,Affoltern am Albis
+19453,S14,Hinwil
+19454,S14,Affoltern am Albis
+19455,S14,Hinwil
+19456,S14,Affoltern am Albis
+19457,S14,Hinwil
+19458,S14,Affoltern am Albis
+19459,S14,Hinwil
+19460,S14,Affoltern am Albis
+19461,S14,Hinwil
+19462,S14,Affoltern am Albis
+19463,S14,Hinwil
+19464,S14,Affoltern am Albis
+19465,S14,Hinwil
+19466,S14,Affoltern am Albis
+19467,S14,Hinwil
+19468,S14,Affoltern am Albis
+19469,S14,Hinwil
+19470,S14,Affoltern am Albis
+19471,S14,Hinwil
+19472,S14,Affoltern am Albis
+19473,S14,Hinwil
+19474,S14,Affoltern am Albis
+19475,S14,Hinwil
+19476,S14,Affoltern am Albis
+19477,S14,Hinwil
+19478,S14,Affoltern am Albis
+19479,S14,Hinwil
+19480,S14,Zürich Altstetten
+19481,S14,Hinwil
+19482,S14,Zürich Altstetten
+19483,S14,Hinwil
+19484,S14,Zürich Altstetten
+19485,S14,Hinwil
+19486,S14,Zürich Altstetten
+19487,S14,Hinwil
+19488,S14,Zürich Altstetten
+19489,S14,Hinwil
+19490,S14,Zürich Altstetten
+19491,S14,Hinwil
+19492,S14,Zürich HB
+19493,S14,Wetzikon ZH
+19518,S15,Niederweningen
+19520,S15,Niederweningen
+19521,S15,Rapperswil SG
+19522,S15,Niederweningen
+19523,S15,Rapperswil SG
+19524,S15,Niederweningen
+19525,S15,Rapperswil SG
+19526,S15,Niederweningen
+19527,S15,Rapperswil SG
+19528,S15,Niederweningen
+19529,S15,Rapperswil SG
+19530,S15,Niederweningen
+19531,S15,Rapperswil SG
+19532,S15,Niederweningen
+19533,S15,Rapperswil SG
+19534,S15,Niederweningen
+19535,S15,Rapperswil SG
+19536,S15,Niederweningen
+19537,S15,Rapperswil SG
+19538,S15,Niederweningen
+19539,S15,Rapperswil SG
+19540,S15,Niederweningen
+19541,S15,Rapperswil SG
+19542,S15,Niederweningen
+19543,S15,Rapperswil SG
+19544,S15,Niederweningen
+19545,S15,Rapperswil SG
+19546,S15,Niederweningen
+19547,S15,Rapperswil SG
+19548,S15,Niederweningen
+19549,S15,Rapperswil SG
+19550,S15,Niederweningen
+19551,S15,Rapperswil SG
+19552,S15,Niederweningen
+19553,S15,Rapperswil SG
+19554,S15,Niederweningen
+19555,S15,Rapperswil SG
+19556,S15,Niederweningen
+19557,S15,Rapperswil SG
+19558,S15,Niederweningen
+19559,S15,Rapperswil SG
+19560,S15,Niederweningen
+19561,S15,Rapperswil SG
+19562,S15,Niederweningen
+19563,S15,Rapperswil SG
+19564,S15,Niederweningen
+19565,S15,Rapperswil SG
+19566,S15,Niederweningen
+19567,S15,Rapperswil SG
+19568,S15,Niederweningen
+19569,S15,Rapperswil SG
+19570,S15,Niederweningen
+19571,S15,Rapperswil SG
+19572,S15,Niederweningen
+19573,S15,Rapperswil SG
+19574,S15,Niederweningen
+19575,S15,Rapperswil SG
+19576,S15,Niederweningen
+19577,S15,Rapperswil SG
+19578,S15,Niederweningen
+19579,S15,Rapperswil SG
+19580,S15,Niederweningen
+19581,S15,Rapperswil SG
+19582,S15,Niederweningen
+19583,S15,Rapperswil SG
+19584,S15,Niederweningen
+19585,S15,Rapperswil SG
+19586,S15,Niederweningen
+19587,S15,Rapperswil SG
+19588,S15,Niederweningen
+19589,S15,Rapperswil SG
+19590,S15,Niederweningen
+19591,S15,Rapperswil SG
+19593,S15,Zürich HB
+19616,S16,Zürich Flughafen
+19618,S16,Zürich Flughafen
+19620,S16,Zürich Flughafen
+19621,S16,Herrliberg-Feldmeilen
+19622,S16,Zürich Flughafen
+19623,S16,Herrliberg-Feldmeilen
+19624,S16,Zürich Flughafen
+19625,S16,Herrliberg-Feldmeilen
+19626,S16,Zürich Flughafen
+19627,S16,Herrliberg-Feldmeilen
+19628,S16,Zürich Flughafen
+19629,S16,Herrliberg-Feldmeilen
+19630,S16,Zürich Flughafen
+19631,S16,Herrliberg-Feldmeilen
+19632,S16,Zürich Flughafen
+19633,S16,Herrliberg-Feldmeilen
+19634,S16,Zürich Flughafen
+19635,S16,Herrliberg-Feldmeilen
+19636,S16,Zürich Flughafen
+19637,S16,Herrliberg-Feldmeilen
+19638,S16,Zürich Flughafen
+19639,S16,Herrliberg-Feldmeilen
+19640,S16,Zürich Flughafen
+19641,S16,Herrliberg-Feldmeilen
+19642,S16,Zürich Flughafen
+19643,S16,Herrliberg-Feldmeilen
+19644,S16,Zürich Flughafen
+19645,S16,Herrliberg-Feldmeilen
+19646,S16,Zürich Flughafen
+19647,S16,Herrliberg-Feldmeilen
+19648,S16,Zürich Flughafen
+19649,S16,Herrliberg-Feldmeilen
+19650,S16,Zürich Flughafen
+19651,S16,Herrliberg-Feldmeilen
+19652,S16,Zürich Flughafen
+19653,S16,Herrliberg-Feldmeilen
+19654,S16,Zürich Flughafen
+19655,S16,Herrliberg-Feldmeilen
+19656,S16,Zürich Flughafen
+19657,S16,Herrliberg-Feldmeilen
+19658,S16,Zürich Flughafen
+19659,S16,Herrliberg-Feldmeilen
+19660,S16,Zürich Flughafen
+19661,S16,Herrliberg-Feldmeilen
+19662,S16,Zürich Flughafen
+19663,S16,Herrliberg-Feldmeilen
+19664,S16,Zürich Flughafen
+19665,S16,Herrliberg-Feldmeilen
+19666,S16,Zürich Flughafen
+19667,S16,Herrliberg-Feldmeilen
+19668,S16,Zürich Flughafen
+19669,S16,Herrliberg-Feldmeilen
+19670,S16,Zürich Flughafen
+19671,S16,Herrliberg-Feldmeilen
+19672,S16,Zürich Flughafen
+19673,S16,Herrliberg-Feldmeilen
+19674,S16,Zürich Flughafen
+19675,S16,Herrliberg-Feldmeilen
+19676,S16,Zürich Flughafen
+19677,S16,Herrliberg-Feldmeilen
+19678,S16,Zürich Flughafen
+19679,S16,Herrliberg-Feldmeilen
+19680,S16,Zürich Flughafen
+19681,S16,Herrliberg-Feldmeilen
+19682,S16,Zürich Flughafen
+19683,S16,Meilen
+19684,S16,Zürich Flughafen
+19685,S16,Meilen
+19686,S16,Zürich Flughafen
+19687,S16,Meilen
+19688,S16,Zürich Flughafen
+19689,S16,Meilen
+19690,S16,Zürich Flughafen
+19691,S16,Meilen
+19693,S16,Rapperswil SG
+19921,S19,Pfäffikon ZH
+19922,S19,Dietikon
+19923,S19,Pfäffikon ZH
+19924,S19,Koblenz
+19925,S19,Pfäffikon ZH
+19926,S19,Dietikon
+19927,S19,Effretikon
+19928,S19,Dietikon
+19929,S19,Effretikon
+19930,S19,Dietikon
+19931,S19,Effretikon
+19932,S19,Dietikon
+19933,S19,Effretikon
+19934,S19,Dietikon
+19935,S19,Effretikon
+19936,S19,Dietikon
+19937,S19,Effretikon
+19938,S19,Dietikon
+19939,S19,Effretikon
+19940,S19,Dietikon
+19941,S19,Effretikon
+19942,S19,Dietikon
+19943,S19,Effretikon
+19944,S19,Dietikon
+19945,S19,Effretikon
+19946,S19,Dietikon
+19947,S19,Effretikon
+19948,S19,Dietikon
+19949,S19,Effretikon
+19950,S19,Dietikon
+19951,S19,Effretikon
+19952,S19,Dietikon
+19953,S19,Effretikon
+19954,S19,Dietikon
+19955,S19,Effretikon
+19956,S19,Koblenz
+19957,S19,Effretikon
+19958,S19,Dietikon
+19959,S19,Effretikon
+19960,S19,Koblenz
+19961,S19,Pfäffikon ZH
+19962,S19,Dietikon
+19963,S19,Pfäffikon ZH
+19964,S19,Koblenz
+19965,S19,Pfäffikon ZH
+19966,S19,Dietikon
+19967,S19,Pfäffikon ZH
+19968,S19,Koblenz
+19969,S19,Pfäffikon ZH
+19970,S19,Dietikon
+19971,S19,Pfäffikon ZH
+19972,S19,Dietikon
+19973,S19,Effretikon
+19974,S19,Dietikon
+19975,S19,Effretikon
+19976,S19,Dietikon
+19977,S19,Effretikon
+19978,S19,Dietikon
+19979,S19,Effretikon
+19980,S19,Zürich HB
+20122,S21,Regensdorf-Watt
+20123,S21,Zürich HB
+20124,S21,Regensdorf-Watt
+20125,S21,Zürich HB
+20126,S21,Regensdorf-Watt
+20127,S21,Zürich HB
+20129,S21,Zürich HB
+20162,S21,Regensdorf-Watt
+20164,S21,Regensdorf-Watt
+20165,S21,Zürich HB
+20166,S21,Regensdorf-Watt
+20167,S21,Zürich HB
+20168,S21,Regensdorf-Watt
+20169,S21,Zürich HB
+20170,S21,Regensdorf-Watt
+20171,S21,Zürich HB
+20418,S24,Thayngen
+20419,S24,Zug
+20420,S24,Weinfelden
+20421,S24,Zug
+20422,S24,Thayngen
+20423,S24,Zug
+20424,S24,Weinfelden
+20425,S24,Zug
+20426,S24,Thayngen
+20427,S24,Zug
+20428,S24,Weinfelden
+20429,S24,Zug
+20430,S24,Thayngen
+20431,S24,Zug
+20432,S24,Weinfelden
+20433,S24,Zug
+20434,S24,Thayngen
+20435,S24,Zug
+20436,S24,Weinfelden
+20437,S24,Zug
+20438,S24,Thayngen
+20439,S24,Zug
+20440,S24,Weinfelden
+20441,S24,Zug
+20442,S24,Thayngen
+20443,S24,Zug
+20444,S24,Weinfelden
+20445,S24,Zug
+20446,S24,Thayngen
+20447,S24,Zug
+20448,S24,Weinfelden
+20449,S24,Zug
+20450,S24,Thayngen
+20451,S24,Zug
+20452,S24,Weinfelden
+20453,S24,Zug
+20454,S24,Thayngen
+20455,S24,Zug
+20456,S24,Weinfelden
+20457,S24,Zug
+20458,S24,Thayngen
+20459,S24,Zug
+20460,S24,Weinfelden
+20461,S24,Zug
+20462,S24,Thayngen
+20463,S24,Zug
+20464,S24,Weinfelden
+20465,S24,Zug
+20466,S24,Thayngen
+20467,S24,Zug
+20468,S24,Weinfelden
+20469,S24,Zug
+20470,S24,Thayngen
+20471,S24,Zug
+20472,S24,Weinfelden
+20473,S24,Zug
+20474,S24,Thayngen
+20475,S24,Zug
+20476,S24,Weinfelden
+20477,S24,Zug
+20478,S24,Thayngen
+20479,S24,Zug
+20480,S24,Effretikon
+20481,S24,Zug
+20482,S24,Effretikon
+20483,S24,Zug
+20484,S24,Effretikon
+20485,S24,Zug
+20486,S24,Effretikon
+20487,S24,Zug
+20488,S24,Effretikon
+20489,S24,Zug
+20490,S24,Bassersdorf
+20491,S24,Zug
+20492,S24,Zürich Flughafen
+20493,S24,Zug
+20495,S24,Zürich HB
