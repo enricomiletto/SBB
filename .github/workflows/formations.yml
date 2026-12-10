@@ -1,0 +1,53 @@
+name: Fetch Oerlikon formations
+
+# Pulls vehicle-based formations for every train through Zürich Oerlikon,
+# rate-limited to 50 requests/minute, and commits the distilled carriage
+# database (crawler/out/) back to the repo. Also uploads it as an artifact.
+#
+# Setup: add a repository secret named OTD_TOKEN (Settings -> Secrets and
+# variables -> Actions -> New repository secret) with your opentransportdata
+# API token (the base64 string, without "Bearer ").
+
+on:
+  schedule:
+    - cron: "17 5 * * *"      # ~06:17 Europe/Zurich in winter; adjust freely
+  workflow_dispatch:           # also run it manually from the Actions tab
+
+permissions:
+  contents: write              # needed to commit the data back
+
+concurrency:
+  group: formations
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Fetch formations (<=50/min)
+        env:
+          OTD_TOKEN: ${{ secrets.OTD_TOKEN }}
+        run: python3 crawler/fetch_formations.py
+
+      - name: Commit data
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add crawler/out
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "formations: $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      - name: Upload data artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: formations-${{ github.run_id }}
+          path: crawler/out
+          if-no-files-found: error
