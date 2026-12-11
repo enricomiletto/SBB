@@ -1,11 +1,11 @@
 {
-  "operationDate": "2026-12-10",
+  "operationDate": "2026-12-11",
   "evu": "SBBP",
   "attempted": 918,
-  "ok": 894,
-  "failed": 24,
+  "ok": 906,
+  "failed": 12,
   "failures": {
-    "400": 14,
-    "429": 10
+    "400": 11,
+    "429": 1
   }
 }
